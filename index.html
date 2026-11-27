@@ -35,7 +35,14 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
 .student-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .student-card{display:flex;flex-direction:column;gap:14px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:10px;background:#fff;min-width:0;transition:transform .2s,box-shadow .2s}
 .student-card:hover{transform:translateY(-2px);box-shadow:0 9px 22px #18314712}
-.student-photo{width:100%;height:190px;flex:0 0 auto;object-fit:cover;object-position:center top;border-radius:7px;background:#eef2f6;border:1px solid #e6ebf1}
+.student-photo {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 7px;
+    background: #f3f5f8;
+}
 .student-placeholder{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eaf0f7,#dce6f1);color:#245b82;font-family:Georgia,serif;font-size:38px;font-weight:700;letter-spacing:1px}
 .student-info{min-width:0;width:100%}
 .student-info h4{font-size:1.05rem;line-height:1.35;color:var(--navy);margin:1px 0 9px}
