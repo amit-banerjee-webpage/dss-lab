@@ -118,6 +118,13 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
     height: 270px;
 }
   
+
+/* Google Calendar */
+.calendar-panel{margin-top:38px;padding:28px}
+.calendar-panel h2{margin:0 0 18px;color:var(--navy);font-family:Georgia,"Times New Roman",serif;font-size:1.65rem}
+.calendar-frame{display:block;width:100%;height:650px;border:1px solid var(--line);border-radius:10px;background:#fff}
+@media(max-width:600px){.calendar-panel{padding:18px}.calendar-frame{height:550px}}
+
 </style>
 </head>
 <body>
@@ -143,6 +150,7 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
     <a href="#masters">Masters Students</a>
     <a href="#contact">Contact</a>
 <a href="#lab-gallery">Lab Photos</a>
+    <a href="#events">Events</a>
 </nav></div>
 <div class="hero"><div class="eyebrow">South Asian University · New Delhi, India</div><h1>Distributed Systems and Services</h1>
 <p>Research on the theory and implementation of autonomous distributed systems—including IoT, edge and cloud computing, and blockchain—to provide transparent, reliable, and customized services.</p></div>
@@ -470,6 +478,20 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
       <figcaption class="lab-photo-caption">Our Lab Community</figcaption>
     </figure>
   </div>
+</section>
+
+
+<section class="section panel calendar-panel"
+         id="events"
+         aria-labelledby="events-heading">
+  <h2 id="events-heading">Lab Events</h2>
+  <iframe
+      class="calendar-frame"
+      src="https://calendar.google.com/calendar/embed?src=c_1d2bd2e7c25e46ea5612e40ee5db00613763579274d8899f037d38ac060f22f3%40group.calendar.google.com&ctz=Asia%2FKolkata"
+      frameborder="0"
+      scrolling="no"
+      title="DSS Laboratory Events Calendar">
+  </iframe>
 </section>
 
 <section class="section" id="contact"><h2 class="section-heading">Contact</h2><div class="contact">
