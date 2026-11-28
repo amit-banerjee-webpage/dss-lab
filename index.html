@@ -491,17 +491,17 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Add your real photo filenames to this list. The paths are relative to this HTML file.
-  const labPhotos = [
-    {src: 'lab-photos/lab-01.jpg', caption: 'Research & Collaboration'},
-    {src: 'lab-photos/lab-02.jpg', caption: 'Seminars & Events'},
-    {src: 'lab-photos/lab-03.jpg', caption: 'Student Activities'},
-    {src: 'lab-photos/lab-04.jpg', caption: 'Our Lab Community'},
-    {src: 'lab-photos/lab-05.jpg', caption: 'Laboratory Moments'},
-    {src: 'lab-photos/lab-06.jpg', caption: 'Research Discussions'},
-    {src: 'lab-photos/lab-07.jpg', caption: 'Academic Events'},
-    {src: 'lab-photos/lab-08.jpg', caption: 'DSS Team'}
-  ];
+// Add your real photo filenames to this list. The paths are relative to this HTML file.
+const labPhotos = [
+  {src: 'lab-photos/lab-01.jpg'},
+  {src: 'lab-photos/lab-02.jpg'},
+  {src: 'lab-photos/lab-03.jpg'},
+  {src: 'lab-photos/lab-04.jpg'},
+  {src: 'lab-photos/lab-05.jpg'},
+  //{src: 'lab-photos/lab-06.jpg'},
+  //{src: 'lab-photos/lab-07.jpg'},
+  //{src: 'lab-photos/lab-08.jpg'}
+];
 
   const tiles = Array.from(document.querySelectorAll('.lab-photo-tile'));
   if (!tiles.length) return;
