@@ -80,6 +80,41 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
 @media(max-width:700px){.selected-alumni-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.selected-alumni-grid{grid-template-columns:1fr}}
 
+
+/* Laboratory news ticker */
+.news-bulletin{display:block;width:100%;background:#fff;border-top:1px solid #e1e8ee;border-bottom:1px solid #e1e8ee;box-shadow:0 3px 12px #18314708}
+.news-bulletin-inner{display:flex;align-items:center;gap:16px;min-height:62px;padding:10px 0}
+.news-bulletin-label{display:flex;align-items:center;gap:9px;flex:0 0 auto;color:#153451;font-size:.88rem;font-weight:800;letter-spacing:.06em;white-space:nowrap}
+.news-live-dot{width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#c58d2c;box-shadow:0 0 0 4px #c58d2c20}
+.news-window{position:relative;display:block;min-width:0;flex:1;overflow:hidden}
+.news-track{display:flex;align-items:center;width:max-content;will-change:transform;animation:news-scroll 42s linear infinite}
+.news-bulletin:hover .news-track,.news-bulletin:focus-within .news-track,.news-bulletin.is-paused .news-track{animation-play-state:paused}
+.news-item{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;padding:0 34px 0 0;color:#354e63;font-size:.91rem;line-height:1.45;white-space:nowrap}
+.news-item:before{content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#d6a94f}
+.news-control{flex:0 0 auto;border:1px solid #dce5ec;border-radius:6px;background:#f7f9fb;color:#153451;padding:6px 11px;font:600 .8rem system-ui;cursor:pointer}
+.news-control:hover{background:#edf3f8}
+@keyframes news-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:650px){.news-bulletin-inner{gap:10px;min-height:56px}.news-bulletin-label{font-size:.78rem}.news-item{font-size:.82rem;padding-right:24px}.news-control{padding:5px 8px;font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){.news-track{animation:none;flex-wrap:wrap;width:auto}.news-window{overflow:visible}.news-control{display:none}}
+
+
+/* DSS laboratory photo slideshow */
+.lab-gallery{margin-top:38px;padding:28px}
+.lab-gallery-heading{margin-bottom:18px}
+.lab-gallery-heading h2{margin:0 0 5px;color:var(--navy);font-size:1.65rem}
+.lab-gallery-heading p{margin:0;color:var(--muted);font-size:.92rem}
+.lab-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.lab-photo-tile{position:relative;isolation:isolate;overflow:hidden;min-width:0;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;background:linear-gradient(135deg,#edf2f6,#dce6ef)}
+.lab-photo-tile img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}
+.lab-photo-tile img.visible{opacity:1}
+.lab-photo-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:14px;text-align:center;color:#61778a}
+.lab-photo-placeholder strong{color:var(--navy);font-size:.95rem}
+.lab-photo-placeholder span{font-size:.82rem}
+.lab-photo-caption{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:30px 14px 10px;color:#fff;font-size:.88rem;font-weight:650;background:linear-gradient(transparent,#102b43d9);pointer-events:none}
+.lab-gallery-note{margin:12px 0 0;color:var(--muted);font-size:.78rem}
+@media(max-width:600px){.lab-gallery{padding:21px}.lab-photo-grid{gap:9px}.lab-photo-caption{font-size:.76rem;padding:24px 9px 8px}}
+@media(prefers-reduced-motion:reduce){.lab-photo-tile img{transition:none}}
+
 </style>
 </head>
 <body>
@@ -104,6 +139,7 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
     <a href="#people">Ph.D. Students</a>      
     <a href="#masters">Masters Students</a>
     <a href="#contact">Contact</a>
+<a href="#lab-gallery">Lab Photos</a>
 </nav></div>
 <div class="hero"><div class="eyebrow">South Asian University · New Delhi, India</div><h1>Distributed Systems and Services</h1>
 <p>Research on the theory and implementation of autonomous distributed systems—including IoT, edge and cloud computing, and blockchain—to provide transparent, reliable, and customized services.</p></div>
@@ -111,48 +147,19 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
 
 <section class="news-bulletin" aria-label="Laboratory news bulletin">
   <div class="container news-bulletin-inner">
-
     <div class="news-bulletin-label">
       <span class="news-live-dot" aria-hidden="true"></span>
       <span>LAB NEWS</span>
     </div>
-
     <div class="news-window" aria-label="Scrolling laboratory announcements">
       <div class="news-track" id="newsTrack">
-
-        <!-- Original announcements -->
-        <div class="news-item">
-          Accepted Conference Papers: Arupriya (ICOIN 2027),
-          Mahen (ICPADS 2026), Lalitha (HPCC 2026)
-        </div>
-
-        <div class="news-item">
-          Upcoming Conferences: ICDCS 2027 (Australia),
-          ICPP 2027 (Sapporo, Japan), IPDPS 2027 (Seattle, USA),
-          Globecom 2027 (UAE)
-        </div>
-
-        <!-- Duplicated announcements for seamless scrolling -->
-        <div class="news-item" aria-hidden="true">
-          Accepted Conference Papers: Arupriya (ICOIN 2027),
-          Mahen (ICPADS 2026), Lalitha (HPCC 2026)
-        </div>
-
-        <div class="news-item" aria-hidden="true">
-          Upcoming Conferences: ICDCS 2027 (Australia),
-          ICPP 2027 (Sapporo, Japan), IPDPS 2027 (Seattle, USA),
-          Globecom 2027 (UAE)
-        </div>
-
+        <div class="news-item">Accepted Conference Papers: Arupriya (ICOIN 2027), Mahen (ICPADS 2026), Lalitha (HPCC 2026)</div>
+        <div class="news-item">Upcoming Conferences: ICDCS 2027 (Australia), ICPP 2027 (Sapporo, Japan), IPDPS 2027 (Seattle, USA), Globecom 2027 (UAE)</div>
+        <div class="news-item" aria-hidden="true">Accepted Conference Papers: Arupriya (ICOIN 2027), Mahen (ICPADS 2026), Lalitha (HPCC 2026)</div>
+        <div class="news-item" aria-hidden="true">Upcoming Conferences: ICDCS 2027 (Australia), ICPP 2027 (Sapporo, Japan), IPDPS 2027 (Seattle, USA), Globecom 2027 (UAE)</div>
       </div>
     </div>
-
-    <button class="news-control" id="newsToggle"
-      type="button" aria-pressed="false"
-      aria-controls="newsTrack">
-      Pause
-    </button>
-
+    <button class="news-control" id="newsToggle" type="button" aria-pressed="false" aria-controls="newsTrack">Pause</button>
   </div>
 </section>
     
@@ -163,6 +170,9 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
 <aside class="panel" id="areas"><h2>Major Research Areas</h2><ul class="area-list">
 <li>Distributed Systems</li><li>Blockchain Technology</li><li>Internet of Things (IoT)</li><li>Edge–Cloud Environment</li><li>Software-Defined Networks</li><li>Mobile Ad Hoc and Sensor Networks</li>
 </ul></aside></div>
+
+
+
 <section class="section panel research-objectives-panel" id="objectives">
 <h2 class="section-heading">Research Objectives</h2>
 <p class="section-intro">The DSS Laboratory focuses on four connected research directions in distributed systems and services: data-efficient sensing, computation offloading across edge–cloud environments, blockchain architecture, and programmable network management. The lab investigates non-uniform sampling methods that reduce the volume of time-varying sensor data while preserving reconstruction accuracy; offloading strategies that use edge and cloud resources to improve latency and energy efficiency; blockchain architectures that address decentralization, scalability, security, smart-contract-based data access, and Layer-2 solutions; and software-defined networking techniques that balance controller workloads through switch migration and fractional switch migration. Together, these directions aim to make distributed services more efficient, scalable, reliable, and responsive to changing application and network requirements.</p>
@@ -427,10 +437,132 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
   </div>
 </section>
 
+<section class="section panel lab-gallery" id="lab-gallery" aria-labelledby="lab-gallery-title">
+  <div class="lab-gallery-heading">
+    <h2 id="lab-gallery-title">Life at DSS Laboratory</h2>
+    <p>Research, collaboration, events, and moments from our laboratory</p>
+  </div>
+  <div class="lab-photo-grid" id="labPhotoGrid">
+    <figure class="lab-photo-tile">
+      <div class="lab-photo-placeholder"><strong>Laboratory Photo 1</strong><span>Add a photo in the lab-photos folder</span></div>
+      <img alt="DSS Laboratory research activity" loading="lazy">
+      <figcaption class="lab-photo-caption">Research &amp; Collaboration</figcaption>
+    </figure>
+    <figure class="lab-photo-tile">
+      <div class="lab-photo-placeholder"><strong>Laboratory Photo 2</strong><span>Add a photo in the lab-photos folder</span></div>
+      <img alt="DSS Laboratory seminar or event" loading="lazy">
+      <figcaption class="lab-photo-caption">Seminars &amp; Events</figcaption>
+    </figure>
+    <figure class="lab-photo-tile">
+      <div class="lab-photo-placeholder"><strong>Laboratory Photo 3</strong><span>Add a photo in the lab-photos folder</span></div>
+      <img alt="DSS Laboratory student activity" loading="lazy">
+      <figcaption class="lab-photo-caption">Student Activities</figcaption>
+    </figure>
+    <figure class="lab-photo-tile">
+      <div class="lab-photo-placeholder"><strong>Laboratory Photo 4</strong><span>Add a photo in the lab-photos folder</span></div>
+      <img alt="DSS Laboratory group photograph" loading="lazy">
+      <figcaption class="lab-photo-caption">Our Lab Community</figcaption>
+    </figure>
+  </div>
+  <p class="lab-gallery-note">The four panels will randomly rotate through the laboratory photographs you add to the gallery image list.</p>
+</section>
+
 <section class="section" id="contact"><h2 class="section-heading">Contact</h2><div class="contact">
 <div class="panel"><p><strong>Distributed Systems and Services Laboratory</strong></p><p>Department of Computer Science and Engineering<br>South Asian University</p>
 <p><strong>Office Address</strong><br>South Asian University, Rajpur Road, Maidan Garhi, New Delhi, Delhi 110068, India.</p></div>
 <div class="panel"><p><strong>Faculty</strong></p><p><a href="https://amit-banerjee-webpage.github.io/main/">Amit Banerjee</a><br>Associate Professor<br>Department of Computer Science and Engineering<br>South Asian University</p></div>
 </div></section></main>
 <footer><div class="container"><span>Distributed Systems and Services Laboratory · South Asian University</span><a href="#top" style="color:#fff">Back to top ↑</a></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  // News ticker pause/play.
+  const bulletin = document.querySelector('.news-bulletin');
+  const newsToggle = document.getElementById('newsToggle');
+  if (bulletin && newsToggle) {
+    newsToggle.addEventListener('click', () => {
+      const paused = bulletin.classList.toggle('is-paused');
+      newsToggle.textContent = paused ? 'Play' : 'Pause';
+      newsToggle.setAttribute('aria-pressed', String(paused));
+    });
+  }
+
+  // Add your real photo filenames to this list. The paths are relative to this HTML file.
+  const labPhotos = [
+    {src: 'lab-photos/lab-01.jpg', caption: 'Research & Collaboration'},
+    {src: 'lab-photos/lab-02.jpg', caption: 'Seminars & Events'},
+    {src: 'lab-photos/lab-03.jpg', caption: 'Student Activities'},
+    {src: 'lab-photos/lab-04.jpg', caption: 'Our Lab Community'},
+    {src: 'lab-photos/lab-05.jpg', caption: 'Laboratory Moments'},
+    {src: 'lab-photos/lab-06.jpg', caption: 'Research Discussions'},
+    {src: 'lab-photos/lab-07.jpg', caption: 'Academic Events'},
+    {src: 'lab-photos/lab-08.jpg', caption: 'DSS Team'}
+  ];
+
+  const tiles = Array.from(document.querySelectorAll('.lab-photo-tile'));
+  if (!tiles.length) return;
+
+  let photoOrder = [];
+  let currentIndex = 0;
+
+  function shuffle(items) {
+    const copy = items.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function nextPhotoSet() {
+    // Re-shuffle when the current deck is exhausted; avoid repeating the previous first image.
+    let nextOrder = shuffle(labPhotos);
+    if (photoOrder.length && nextOrder[0].src === photoOrder[photoOrder.length - 1].src && nextOrder.length > 1) {
+      [nextOrder[0], nextOrder[1]] = [nextOrder[1], nextOrder[0]];
+    }
+    photoOrder = nextOrder;
+    currentIndex = 0;
+    showFourPhotos();
+  }
+
+  function showFourPhotos() {
+    tiles.forEach((tile, index) => {
+      const photo = photoOrder[(currentIndex + index) % photoOrder.length];
+      const img = tile.querySelector('img');
+      const placeholder = tile.querySelector('.lab-photo-placeholder');
+      const caption = tile.querySelector('.lab-photo-caption');
+      img.classList.remove('visible');
+      img.onload = () => {
+        placeholder.hidden = true;
+        img.classList.add('visible');
+      };
+      img.onerror = () => {
+        img.classList.remove('visible');
+        placeholder.hidden = false;
+        placeholder.querySelector('strong').textContent = 'Photo not added yet';
+        placeholder.querySelector('span').textContent = photo.src;
+      };
+      img.src = photo.src;
+      img.alt = photo.caption;
+      caption.textContent = photo.caption;
+    });
+  }
+
+  function advanceSlideshow() {
+    if (!photoOrder.length) {
+      nextPhotoSet();
+      return;
+    }
+    currentIndex = (currentIndex + tiles.length) % photoOrder.length;
+    if (currentIndex === 0) photoOrder = shuffle(photoOrder);
+    showFourPhotos();
+  }
+
+  if (labPhotos.length) {
+    nextPhotoSet();
+    window.setInterval(advanceSlideshow, 6000);
+  }
+});
+</script>
+
 </body></html>
