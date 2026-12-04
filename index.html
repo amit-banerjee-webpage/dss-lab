@@ -38,6 +38,55 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
     border-radius: 10px;
     background: #fff;
 }
+
+/* Announcements */
+.news-bulletin-inner {
+  display: block;
+  padding: 15px 20px;
+}
+
+.news-bulletin-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.news-list {
+  list-style-type: disc;
+  padding-left: 25px;
+  margin: 0;
+}
+
+.news-list li {
+  padding: 10px 0;
+  line-height: 1.7;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
+
+.news-list b {
+  font-weight: 700;
+}
+
+.congratulations {
+  color: #d4a017;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.news-live-dot {
+  width: 9px;
+  height: 9px;
+  background: #28a745;
+  border-radius: 50%;
+  display: inline-block;
+}
+
   
 /* Ph.D. students and alumni */
 .people-panel{padding:28px;margin-top:42px}
@@ -164,25 +213,37 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
 <p>Research on the theory and implementation of autonomous distributed systems—including IoT, edge and cloud computing, and blockchain—to provide transparent, reliable, and customized services.</p></div>
 </div></header>
 
+
 <section class="news-bulletin" aria-label="Laboratory news bulletin">
   <div class="container news-bulletin-inner">
+
     <div class="news-bulletin-label">
       <span class="news-live-dot" aria-hidden="true"></span>
       <span>Announcements</span>
     </div>
-    <div class="news-window" aria-label="Scrolling laboratory announcements">
-      <div class="news-track" id="newsTrack">
-        <div class="news-item">
+
+    <div class="news-window">
+      <ul class="news-list">
+
+        <li>
           <b>Accepted Conference Papers:</b>
-          Arupriya (ICOIN'27 + ANTS'26), Mahen (ICPADS'26 + ANTS'26), Lalitha (HPCC 2026).
-          <span style="color: #d4a017; font-weight: bold;">
+          Arupriya (ICOIN'27 + ANTS'26),
+          Mahen (ICPADS'26 + ANTS'26),
+          Lalitha (HPCC 2026).
+          <span class="congratulations">
             Congratulations to all!
           </span>
-        </div>
-        <div class="news-item"><b>Upcoming Conferences:</b> <i>ICDCS 2027</i> (Australia), <i>ICPP 2027</i> (Sapporo, Japan), <i>IPDPS 2027</i> (Seattle, USA), <i>Globecom 2027</i> (UAE)</div>
-      </div>
+        </li>
+
+        <li>
+          <b>Upcoming Conferences:</b>
+          <i>ICDCS 2027</i> (Australia),
+          <i>ICPP 2027</i> (Sapporo, Japan),
+          <i>IPDPS 2027</i> (Seattle, USA),
+          <i>Globecom 2027</i> (UAE).
+        </li>
+      </ul>
     </div>
-    <button class="news-control" id="newsToggle" type="button" aria-pressed="false" aria-controls="newsTrack">Pause</button>
   </div>
 </section>
     
