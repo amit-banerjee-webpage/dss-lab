@@ -64,7 +64,7 @@ h1,h2,h3,h4{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold-soft);text-transform:uppercase;letter-spacing:.18em;font-size:.74rem;font-weight:700}
 .eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
 .hero h1{margin:18px 0 22px;font-size:clamp(2.6rem,6vw,4.6rem);font-weight:600}
-.hero-lead{max-width:640px;margin:0 0 34px;color:rgba(255,255,255,.8);font-size:1.12rem}
+.hero-lead{max-width:760px;margin:0 0 34px;color:rgba(255,255,255,.82);font-size:1.1rem;line-height:1.75}
 .btn-row{display:flex;flex-wrap:wrap;gap:14px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s}
 .btn:hover{transform:translateY(-2px)}
@@ -167,11 +167,8 @@ details.framework[open] summary::before{transform:rotate(45deg)}
 .sub-head h3{margin:0;color:var(--navy);font-size:1.45rem}
 .sub-head .count{padding:3px 10px;border-radius:999px;background:#fdf3de;color:var(--gold-deep);font-size:.78rem;font-weight:700;font-family:var(--sans)}
 .sub-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
-.student-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-.student .photo-wrap{height:190px}
-.student .student-info{padding:14px 14px 18px}
-.student .student-info h4{font-size:1rem;margin-bottom:8px}
-.student .tags span{font-size:.7rem;padding:3px 8px}
+.student-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.student .photo-wrap{height:250px}
 .student{overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
 .student:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
 .photo-wrap{position:relative;height:240px;background:radial-gradient(circle at 50% 120%,#dfe9f2,#f6f9fc 70%);overflow:hidden}
@@ -247,11 +244,6 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
 
 /* ---------- Responsive ---------- */
 @media(max-width:1100px){
-  .student-grid{gap:10px}
-  .student .photo-wrap{height:150px}
-  .student .student-info{padding:10px 10px 14px}
-  .student .student-info h4{font-size:.9rem}
-  .student .tags span{font-size:.64rem;padding:2px 6px}
   .nav-links a{padding:8px 9px;font-size:.84rem}
   .dir-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .m-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -274,9 +266,9 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
   .news-card{padding:26px}
   .news-head h3{font-size:1.25rem}
   .dir-grid,.contact{grid-template-columns:1fr}
-  .student-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:44%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
-  .student{scroll-snap-align:start}
-  .student .photo-wrap{height:170px}
+  .student-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .student .photo-wrap{height:180px}
+  .student .student-info{padding:14px}
   .contact .c-card:first-child{grid-column:auto}
   .m-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .area-list{grid-template-columns:1fr}
@@ -334,7 +326,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
     <div>
       <div class="eyebrow">South Asian University · New Delhi, India</div>
       <h1>Distributed Systems &amp; Services Laboratory</h1>
-      <p class="hero-lead">Research on the theory and implementation of autonomous distributed systems, including IoT, edge and cloud computing, and blockchain, to provide transparent, reliable, and customized services.</p>
+      <p class="hero-lead">The Distributed Systems and Services (DSS) laboratory brings together researchers working on the theoretical and implementational challenges of integrating autonomous distributed systems, such as IoT, edge and cloud computing, and blockchain technology. Through research across these domains, the lab aims to contribute to academia, industry, and society, while addressing practical challenges and creating real-world impact.</p>
       <div class="btn-row">
         <a class="btn btn-gold" href="#objectives">Explore our research
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -349,13 +341,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
 
 <!-- ============ About ============ -->
 <section class="section" id="about">
-  <span class="kicker">Who we are</span>
-  <h2 class="section-title">Welcome to DSS</h2>
   <div class="about-grid">
-    <div class="card about-text reveal" style="grid-column:1/-1">
-      <p>The Distributed Systems and Services (DSS) laboratory brings together researchers working on the theoretical and implementational challenges of integrating autonomous distributed systems, such as IoT, edge and cloud computing, and blockchain technology. Through research across these domains, the lab aims to contribute to academia, industry, and society, while addressing practical challenges and creating real-world impact.</p>
-      <div class="about-sig"><span class="badge">CSE</span><span>Department of Computer Science and Engineering<br>South Asian University, New Delhi</span></div>
-    </div>
     <aside class="card areas reveal" id="areas">
       <h3>Major Research Areas</h3>
       <ul class="area-list">
@@ -479,8 +465,10 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
 </section>
 
 <!-- ============ Recent & selected papers ============ -->
-<!-- To add a paper: copy one <li> below, fill in the year, title, authors, venue and links,
-     and remove the "placeholder" class so the text shows in full colour. -->
+<!-- To add a paper: copy one <li> below and fill in the year, title, authors and venue.
+     Set data-date to the publication year and month (YYYY-MM). The list sorts itself
+     newest first, so a new paper can go anywhere in the list.
+     Optional links can go after the text block: <div class="p-links"><a href="...">PDF</a><a href="...">DOI</a></div> -->
 <section class="section" id="papers" aria-labelledby="papers-heading">
   <div class="papers-head">
     <div>
@@ -491,41 +479,37 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
     <a class="btn btn-outline" href="https://amit-banerjee-webpage.github.io/main/">Full publication list ↗</a>
   </div>
   <ol class="paper-list">
-      <li class="card paper placeholder reveal">
-        <span class="p-year">20XX</span>
+      <li class="card paper reveal" data-date="2024-06">
+        <span class="p-year">2024</span>
         <div>
-          <h3>Paper title to be added</h3>
-          <p class="p-authors">Author One, Author Two, Amit Banerjee</p>
-          <p class="p-venue">Conference or Journal name, Year</p>
+          <h3>Cardinality constraint non-uniform sampling for maximizing reconstruction accuracy of time-varying signals</h3>
+          <p class="p-authors">S. Pandey and A. Banerjee</p>
+          <p class="p-venue">IEEE Transactions on Information Theory, vol. 70, issue 9, pp. 6746–6756, June 2024</p>
         </div>
-        <div class="p-links"><a href="#">PDF</a><a href="#">DOI</a></div>
       </li>
-      <li class="card paper placeholder reveal">
-        <span class="p-year">20XX</span>
+      <li class="card paper reveal" data-date="2024-01">
+        <span class="p-year">2024</span>
         <div>
-          <h3>Paper title to be added</h3>
-          <p class="p-authors">Author One, Author Two, Amit Banerjee</p>
-          <p class="p-venue">Conference or Journal name, Year</p>
+          <h3>FractionalLB: Controller Load Balancing using Fractional Switch Migration in Software-Defined Networks</h3>
+          <p class="p-authors">U. Prajapati, B. C. Chatterjee, and A. Banerjee</p>
+          <p class="p-venue">IEEE Networking Letters, vol. 6, issue 2, January 2024</p>
         </div>
-        <div class="p-links"><a href="#">PDF</a><a href="#">DOI</a></div>
       </li>
-      <li class="card paper placeholder reveal">
-        <span class="p-year">20XX</span>
+      <li class="card paper reveal" data-date="2023-10">
+        <span class="p-year">2023</span>
         <div>
-          <h3>Paper title to be added</h3>
-          <p class="p-authors">Author One, Author Two, Amit Banerjee</p>
-          <p class="p-venue">Conference or Journal name, Year</p>
+          <h3>OptiGSM: Greedy-Based Load Balancing with Minimum Switch Migrations in Software-Defined Networks</h3>
+          <p class="p-authors">U. Prajapati, B. C. Chatterjee, and A. Banerjee</p>
+          <p class="p-venue">IEEE Transactions on Network and Service Management, vol. 21, issue 2, October 2023</p>
         </div>
-        <div class="p-links"><a href="#">PDF</a><a href="#">DOI</a></div>
       </li>
-      <li class="card paper placeholder reveal">
-        <span class="p-year">20XX</span>
+      <li class="card paper reveal" data-date="2021-10">
+        <span class="p-year">2021</span>
         <div>
-          <h3>Paper title to be added</h3>
-          <p class="p-authors">Author One, Author Two, Amit Banerjee</p>
-          <p class="p-venue">Conference or Journal name, Year</p>
+          <h3>Decentralized on-chain data access via smart contracts in ethereum blockchain</h3>
+          <p class="p-authors">M. S. Chishti, F. Sufyan, and A. Banerjee</p>
+          <p class="p-venue">IEEE Transactions on Network and Service Management, vol. 19, issue 1, October 2021</p>
         </div>
-        <div class="p-links"><a href="#">PDF</a><a href="#">DOI</a></div>
       </li>
   </ol>
 </section>
@@ -729,6 +713,14 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, {rootMargin: '-45% 0px -50% 0px'});
   sections.forEach(s => spy.observe(s));
+
+  /* ---- Keep papers sorted newest first (by data-date, YYYY-MM) ---- */
+  const paperList = document.querySelector('.paper-list');
+  if (paperList) {
+    Array.from(paperList.children)
+      .sort((a, b) => (b.dataset.date || '').localeCompare(a.dataset.date || ''))
+      .forEach(li => paperList.appendChild(li));
+  }
 
   /* ---- Reveal on scroll ---- */
   const revealEls = document.querySelectorAll('.reveal');
