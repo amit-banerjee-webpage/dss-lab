@@ -4,310 +4,408 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Research, objectives, Ph.D. students, and alumni of the Distributed Systems and Services Laboratory at South Asian University.">
+<meta name="theme-color" content="#0b1e33">
 <title>Distributed Systems and Services Laboratory | South Asian University</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#153451;--blue:#245b82;--ink:#263746;--muted:#627487;--paper:#fff;--wash:#f3f6f9;--line:#e1e8ee;--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--wash);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.container{width:min(var(--max),calc(100% - 40px));margin:0 auto}
-.site-header{color:#fff;background:linear-gradient(120deg,#12314d,#245b82)}.topbar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:17px 0;border-bottom:1px solid #ffffff2b}
-.brand{display:inline-flex;align-items:center;gap:11px;color:#fff;font-weight:700;letter-spacing:.02em;line-height:1}
-.brand:hover{text-decoration:none}.brand span{display:flex;flex-direction:column;gap:4px}
-.brand strong{font-size:1.12rem;letter-spacing:.12em}.brand small{font-size:.62rem;letter-spacing:.19em;color:#f0ce86}
-.lab-logo{width:48px;height:48px;flex:0 0 48px}
-nav{display:flex;flex-wrap:wrap;gap:19px}nav a{color:#ffffffe8;font-size:.92rem}
-.hero{padding:58px 0 64px}.eyebrow{color:#f0ce86;text-transform:uppercase;letter-spacing:.13em;font-size:.78rem;font-weight:700}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2}h1{max-width:800px;margin:12px 0 15px;font-size:clamp(2.3rem,5vw,3.65rem);font-weight:600}.hero p{max-width:790px;margin:0;color:#ffffffdc;font-size:1.1rem}
-main{padding:34px 0 65px}.intro-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;margin-bottom:26px}
-.panel,.research-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:0 5px 20px #1831470b}.panel{padding:28px}.panel h2,.section-heading{margin:0 0 14px;color:var(--navy);font-size:1.65rem}.panel p{margin:0 0 12px}
-.area-list{display:flex;flex-wrap:wrap;gap:9px;padding:0;margin:18px 0 0;list-style:none}.area-list li{padding:7px 11px;color:#294c68;background:#edf3f8;border-radius:6px;font-size:.88rem;font-weight:600}
-.section{margin-top:42px;scroll-margin-top:20px}.section-intro{max-width:980px;color:var(--muted);margin:-4px 0 22px}.research-objectives-panel{padding:28px;margin-top:42px}.research-objectives-panel .section-heading{margin-bottom:14px}.research-figure{margin:26px 0 0;padding:14px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 20px #1831470b}.research-figure svg{display:block;width:100%;height:auto}.research-figure figcaption{padding:10px 8px 2px;text-align:center;color:var(--muted);font-size:.9rem}
-.research-card{padding:24px}.research-card h3{margin:0 0 12px;color:var(--navy);font-size:1.3rem}.research-card p{margin:0 0 13px}.research-card h4{margin:19px 0 8px;color:var(--blue);font-size:.9rem;text-transform:uppercase;letter-spacing:.06em}
-.pub-list{padding-left:20px;margin:0}.pub-list li{margin:0 0 9px;font-size:.92rem}.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact .panel{padding:24px}.contact strong{color:var(--navy)}
-footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){.topbar{align-items:flex-start;flex-direction:column}nav{gap:12px 16px}.intro-grid,.research-grid,.contact{grid-template-columns:1fr}.hero{padding:43px 0 48px}}
-@media(max-width:480px){.container{width:min(100% - 28px,var(--max))}.panel,.research-card{padding:21px}}
-@keyframes news-scroll {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
+:root{
+  --night:#08182a;--navy:#0f2a45;--navy-2:#153451;--blue:#2a6a98;--sky:#5fa8d3;
+  --gold:#e3b55a;--gold-soft:#f3d79a;--gold-deep:#a9792a;
+  --ink:#1d2f40;--muted:#5d7083;--paper:#fff;--wash:#f4f7fa;--line:#e2e9ef;
+  --radius:18px;--max:1180px;
+  --shadow-sm:0 2px 8px rgba(15,42,69,.06);
+  --shadow:0 10px 30px rgba(15,42,69,.08);
+  --shadow-lg:0 24px 60px rgba(15,42,69,.16);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
-.calendar-frame {
-    display: block;
-    width: 100%;
-    height: 650px;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: #fff;
-}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);background:var(--wash);font:16px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--blue);text-decoration:none;transition:color .2s}
+a:hover{color:var(--gold-deep)}
+.container{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px;border-radius:8px}
+.skip:focus{left:12px}
 
-/* News Bulletin */
-.news-bulletin-inner {
-  padding: 20px;
-}
+/* ---------- Header ---------- */
+.site-nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,padding .3s;padding:18px 0}
+.site-nav.scrolled{background:rgba(8,24,42,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:#fff;font-weight:700;line-height:1}
+.brand:hover{color:#fff}
+.brand span{display:flex;flex-direction:column;gap:5px}
+.brand strong{font-size:1.15rem;letter-spacing:.16em}
+.brand small{font-size:.6rem;letter-spacing:.24em;color:var(--gold-soft)}
+.lab-logo{width:46px;height:46px;flex:0 0 46px;color:#fff;transition:transform .6s}
+.brand:hover .lab-logo{transform:rotate(60deg)}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{position:relative;color:rgba(255,255,255,.82);font-size:.88rem;font-weight:500;padding:8px 12px;border-radius:999px;transition:color .2s,background .2s}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nav-links a.active{color:#fff;background:rgba(227,181,90,.18);box-shadow:inset 0 0 0 1px rgba(227,181,90,.4)}
+.nav-links a.ext::after{content:"↗";margin-left:4px;font-size:.75em;opacity:.7}
+.menu-btn{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.25);border-radius:12px;background:transparent;color:#fff;cursor:pointer}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:20px;height:2px;margin:auto;background:currentColor;border-radius:2px;position:relative;transition:transform .3s,background .3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-open .menu-btn span{background:transparent}
+.menu-open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}
+.menu-open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
 
-.announcement-heading {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 15px;
-  font-size: 1.25rem;
-  font-weight: 700;
-}
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1200px 600px at 85% -10%,#1f5a86 0%,transparent 60%),radial-gradient(900px 500px at -10% 110%,#173d63 0%,transparent 55%),linear-gradient(160deg,var(--night),var(--navy) 55%,#123659);padding:150px 0 110px;isolation:isolate}
+#netCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.75}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:linear-gradient(transparent,rgba(8,24,42,.35));z-index:-1}
+.hero-grid{display:block}.hero-grid>div{max-width:860px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold-soft);text-transform:uppercase;letter-spacing:.18em;font-size:.74rem;font-weight:700}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.hero h1{margin:18px 0 22px;font-size:clamp(2.6rem,6vw,4.6rem);font-weight:600}
+.hero h1 em{font-style:italic;background:linear-gradient(100deg,var(--gold-soft),var(--gold) 50%,#f7e4b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{max-width:640px;margin:0 0 34px;color:rgba(255,255,255,.8);font-size:1.12rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-soft),var(--gold));color:#2a1d05;box-shadow:0 10px 30px rgba(227,181,90,.35)}
+.btn-gold:hover{color:#2a1d05;box-shadow:0 14px 36px rgba(227,181,90,.5)}
+.btn-ghost{color:#fff;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{color:#fff;background:rgba(255,255,255,.12)}
+.btn svg{width:16px;height:16px}
+.scroll-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.35);border-radius:14px}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
 
-.news-live-dot {
-  width: 9px;
-  height: 9px;
-  background: #28a745;
-  border-radius: 50%;
-  flex-shrink: 0;
-  animation: livePulse 1.5s infinite;
-}
+/* ---------- Announcements ---------- */
+.news{position:relative;z-index:5;margin-top:-34px}
+.news-card{display:flex;align-items:center;gap:20px;padding:16px 18px 16px 22px;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.news-label{display:flex;align-items:center;gap:10px;flex:0 0 auto;padding:8px 14px;border-radius:999px;background:var(--navy);color:#fff;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.news-window{position:relative;flex:1;min-width:0;min-height:54px}
+.news-item{position:absolute;inset:0;display:flex;align-items:center;margin:0;font-size:.95rem;line-height:1.5;color:#2f4558;opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s;pointer-events:none}
+.news-item.show{opacity:1;transform:none;pointer-events:auto}
+.news-item b{color:var(--navy-2);margin-right:6px}
+.congrats{color:var(--gold-deep);font-weight:700}
+.news-ctrl{display:flex;gap:6px;flex:0 0 auto}
+.news-ctrl button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--wash);color:var(--navy-2);cursor:pointer;font-size:.9rem;transition:background .2s}
+.news-ctrl button:hover{background:#e8eff5}
+.news-dots{display:flex;gap:6px;align-items:center;margin-right:6px}
+.news-dots i{width:6px;height:6px;border-radius:50%;background:#cfdae3;transition:background .3s,width .3s}
+.news-dots i.on{width:18px;border-radius:4px;background:var(--gold)}
 
-.announcement-window {
-  height: 90px;
-  overflow: hidden;
-  position: relative;
-}
+/* ---------- Sections ---------- */
+main{padding:70px 0 90px}
+.section{margin-top:110px}
+.section:first-child{margin-top:0}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--gold-deep);font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.kicker::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--gold)}
+.section-title{margin:12px 0 14px;color:var(--navy);font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:600}
+.section-lead{max-width:820px;margin:0 0 36px;color:var(--muted);font-size:1.03rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
 
-.announcement-list {
-  margin: 0;
-  padding-left: 25px;
-  animation: announcementScroll 12s linear infinite;
-}
+/* About */
+.about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:stretch}
+.about-text{padding:38px}
+.about-text p{margin:0;font-size:1.05rem;color:#34495c}
+.about-text p::first-letter{float:left;font-family:var(--serif);font-size:3.6rem;line-height:.9;padding:6px 10px 0 0;color:var(--gold-deep)}
+.about-sig{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:22px;border-top:1px dashed var(--line);font-size:.9rem;color:var(--muted)}
+.about-sig .badge{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--navy);color:var(--gold-soft);font-family:var(--serif);font-weight:700}
+.areas{padding:34px;background:linear-gradient(160deg,var(--navy),#1b4870);color:#fff;border:none;position:relative;overflow:hidden}
+.areas::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(255,255,255,.08);box-shadow:0 0 0 30px rgba(255,255,255,.03),0 0 0 60px rgba(255,255,255,.02)}
+.areas h3{margin:0 0 20px;font-size:1.45rem;color:#fff}
+.area-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0;margin:0;list-style:none;position:relative}
+.area-list li{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);font-size:.88rem;font-weight:600;line-height:1.3;transition:background .2s,transform .2s}
+.area-list li:hover{background:rgba(227,181,90,.16);transform:translateX(3px)}
+.area-list svg{flex:0 0 20px;width:20px;height:20px;color:var(--gold)}
 
-.announcement-list li {
-  min-height: 90px;
-  box-sizing: border-box;
-  padding: 10px 0;
-  line-height: 1.7;
-}
+/* Research objectives */
+.dir-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.dir{position:relative;padding:28px 24px 26px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.dir:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.dir::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
+.dir .num{position:absolute;right:18px;top:12px;font-family:var(--serif);font-size:3.4rem;font-weight:700;color:var(--c);opacity:.12;line-height:1}
+.dir .ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c)}
+.dir .ico svg{width:26px;height:26px}
+.dir h3{margin:0 0 12px;font-size:1.2rem;color:var(--navy)}
+.dir ul{margin:0;padding:0;list-style:none}
+.dir li{position:relative;padding-left:18px;margin:6px 0;font-size:.9rem;color:var(--muted);line-height:1.5}
+.dir li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:2px;background:var(--c);opacity:.7}
+.outcome{margin-top:22px;padding:22px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 28px;border-radius:var(--radius);background:linear-gradient(120deg,var(--navy),#1d527d);color:#fff}
+.outcome strong{font-family:var(--serif);font-weight:600;font-size:1.1rem}
+.outcome span{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:var(--gold-soft)}
+.outcome span::before{content:"✦";font-size:.7rem}
+details.framework{margin-top:22px}
+details.framework summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;color:var(--blue)}
+details.framework summary::-webkit-details-marker{display:none}
+details.framework summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e6eef5;transition:transform .3s}
+details.framework[open] summary::before{transform:rotate(45deg)}
+.research-figure{margin:18px 0 0;padding:16px}
+.research-figure svg{display:block;width:100%;height:auto}
+.research-figure figcaption{padding:10px 8px 2px;text-align:center;color:var(--muted);font-size:.88rem}
 
-.congratulations {
-  color: #d4a017;
-  font-weight: bold;
-}
+/* People */
+.sub-head{display:flex;align-items:center;gap:14px;margin:0 0 22px}
+.sub-head h3{margin:0;color:var(--navy);font-size:1.45rem}
+.sub-head .count{padding:3px 10px;border-radius:999px;background:#fdf3de;color:var(--gold-deep);font-size:.78rem;font-weight:700;font-family:var(--sans)}
+.sub-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.student-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.student{overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.student:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.photo-wrap{position:relative;height:240px;background:radial-gradient(circle at 50% 120%,#dfe9f2,#f6f9fc 70%);overflow:hidden}
+.photo-wrap img{width:100%;height:100%;object-fit:contain;object-position:center bottom;transition:transform .5s}
+.student:hover .photo-wrap img{transform:scale(1.04)}
+.photo-wrap .initials{position:absolute;inset:0;display:none;place-items:center;font-family:var(--serif);font-size:3rem;font-weight:700;color:var(--blue)}
+.photo-wrap.noimg img{display:none}.photo-wrap.noimg .initials{display:grid}
+.student-info{padding:20px 22px 24px;border-top:1px solid var(--line)}
+.student-info h4{margin:0 0 10px;font-size:1.15rem;color:var(--navy)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{padding:4px 10px;border-radius:999px;background:#eef4f9;color:#2b5576;font-size:.76rem;font-weight:600}
+.alumni-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.alum{display:grid;grid-template-columns:130px 1fr;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.alum:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.alum .photo-wrap{height:100%;min-height:200px}
+.alum .photo-wrap img{object-fit:cover;object-position:center top}
+.alum-body{padding:22px 24px}
+.alum-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.alum-top h4{margin:0;font-size:1.15rem;color:var(--navy)}
+.year{flex:0 0 auto;padding:3px 10px;border-radius:999px;background:var(--navy);color:var(--gold-soft);font-size:.74rem;font-weight:700;letter-spacing:.04em}
+.thesis{margin:0 0 14px;font-family:var(--serif);font-style:italic;font-size:.98rem;line-height:1.45;color:#3a5165}
+.affil{display:flex;gap:8px;align-items:flex-start;margin:0;font-size:.86rem;color:var(--muted);line-height:1.5}
+.affil svg{flex:0 0 16px;width:16px;height:16px;margin-top:2px;color:var(--gold-deep)}
+.affil a{font-weight:600}
 
-.announcement-window:hover .announcement-list {
-  animation-play-state: paused;
-}
+/* Masters */
+.m-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.m-card{display:flex;align-items:center;gap:14px;padding:16px 18px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.m-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d4e0ea}
+.avatar{flex:0 0 46px;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:700;font-size:.95rem;color:#fff;background:linear-gradient(135deg,var(--blue),var(--navy))}
+.m-card.current .avatar{background:linear-gradient(135deg,var(--gold),var(--gold-deep))}
+.m-card h4{margin:0 0 3px;font-family:var(--sans);font-size:.95rem;font-weight:700;color:var(--navy);line-height:1.3}
+.m-card h4 small{display:block;font-weight:600;font-size:.72rem;color:var(--blue);letter-spacing:.02em}
+.m-meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.m-meta .period{color:var(--gold-deep);font-weight:700}
 
-@keyframes announcementScroll {
-  0% {
-    transform: translateY(0);
-  }
-  40% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-90px);
-  }
-  90% {
-    transform: translateY(-90px);
-  }
-  100% {
-    transform: translateY(-180px);
-  }
-}
-
-@keyframes livePulse {
-  0%, 100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.35;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .announcement-list,
-  .news-live-dot {
-    animation: none;
-  }
-
-  .announcement-window {
-    height: auto;
-  }
-}
-
-  
-/* Ph.D. students and alumni */
-.people-panel{padding:28px;margin-top:42px}
-.people-panel .section-head{display:flex;align-items:center;gap:13px;margin-bottom:21px}
-.people-panel .section-mark{width:5px;height:29px;background:#d6a94f;border-radius:5px;flex:0 0 5px}
-.people-panel .section-head h3{margin:0;color:var(--navy);font-size:1.55rem}
-.student-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.student-card{display:flex;flex-direction:column;gap:14px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:10px;background:#fff;min-width:0;transition:transform .2s,box-shadow .2s}
-.student-card:hover{transform:translateY(-2px);box-shadow:0 9px 22px #18314712}
-.student-photo {
-    width: 100%;
-    height: 190px;
-    object-fit: contain;
-    object-position: center;
-    border-radius: 7px;
-    background: #ffffff;
-}
-.student-placeholder{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eaf0f7,#dce6f1);color:#245b82;font-family:Georgia,serif;font-size:38px;font-weight:700;letter-spacing:1px}
-.student-info{min-width:0;width:100%}
-.student-info h4{font-size:1.05rem;line-height:1.35;color:var(--navy);margin:1px 0 9px}
-.student-info p{font-size:.88rem;color:var(--muted);margin:7px 0;line-height:1.55}
-.student-info strong{color:var(--ink)}
-.student-info a{overflow-wrap:anywhere}
-.people-panel.alumni .student-card{background:#fcfdff}
-@media(max-width:900px){.student-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.student-grid{grid-template-columns:1fr}.people-panel{padding:21px}}
-
-
-/* Master's students and alumni */
-.masters-panel{padding:28px;margin-top:34px}
-.masters-panel .section-head{display:flex;align-items:center;gap:13px;margin-bottom:21px}
-.masters-panel .section-mark{width:5px;height:29px;background:#d6a94f;border-radius:5px;flex:0 0 5px}
-.masters-panel .section-head h3{margin:0;color:var(--navy);font-size:1.45rem}
-.masters-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.masters-card{padding:16px 17px;border:1px solid var(--line);border-radius:9px;background:#fff;min-width:0}
-.masters-card h4{margin:0 0 5px;color:var(--navy);font-size:1rem;line-height:1.35}
-.masters-card p{margin:0;color:var(--muted);font-size:.88rem}
-.masters-card .period{color:#96702a;font-weight:700;font-size:.8rem;letter-spacing:.2px}
-@media(max-width:900px){.masters-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.masters-grid{grid-template-columns:1fr}.masters-panel{padding:21px}}
-
-
-/* Five-column layout for selected M.Sc. alumni */
-.selected-alumni-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.selected-alumni-grid .masters-card{padding:13px 12px}
-.selected-alumni-grid .masters-card h4{font-size:.92rem}
-.selected-alumni-grid .masters-card p{font-size:.8rem}
-@media(max-width:1050px){.selected-alumni-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){.selected-alumni-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:460px){.selected-alumni-grid{grid-template-columns:1fr}}
-
-
-/* Laboratory news ticker */
-.news-bulletin{display:block;width:100%;background:#fff;border-top:1px solid #e1e8ee;border-bottom:1px solid #e1e8ee;box-shadow:0 3px 12px #18314708}
-.news-bulletin-inner{display:flex;align-items:center;gap:16px;min-height:62px;padding:10px 0}
-.news-bulletin-label{display:flex;align-items:center;gap:9px;flex:0 0 auto;color:#153451;font-size:.88rem;font-weight:800;letter-spacing:.06em;white-space:nowrap}
-.news-live-dot{width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#c58d2c;box-shadow:0 0 0 4px #c58d2c20}
-.news-window{position:relative;display:block;min-width:0;flex:1;overflow:hidden}
-.news-track{display:flex;align-items:center;width:max-content;will-change:transform;animation:news-scroll 42s linear infinite}
-.news-bulletin:hover .news-track,.news-bulletin:focus-within .news-track,.news-bulletin.is-paused .news-track{animation-play-state:paused}
-.news-item{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;padding:0 34px 0 0;color:#354e63;font-size:.91rem;line-height:1.45;white-space:nowrap}
-.news-item:before{content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#d6a94f}
-.news-control{flex:0 0 auto;border:1px solid #dce5ec;border-radius:6px;background:#f7f9fb;color:#153451;padding:6px 11px;font:600 .8rem system-ui;cursor:pointer}
-.news-control:hover{background:#edf3f8}
-@keyframes news-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(max-width:650px){.news-bulletin-inner{gap:10px;min-height:56px}.news-bulletin-label{font-size:.78rem}.news-item{font-size:.82rem;padding-right:24px}.news-control{padding:5px 8px;font-size:.75rem}}
-@media(prefers-reduced-motion:reduce){.news-track{animation:none;flex-wrap:wrap;width:auto}.news-window{overflow:visible}.news-control{display:none}}
-
-
-/* DSS laboratory photo slideshow */
-.lab-gallery{margin-top:38px;padding:28px}
-.lab-gallery-heading{margin-bottom:18px}
-.lab-gallery-heading h2{margin:0 0 5px;color:var(--navy);font-size:1.65rem}
-.lab-gallery-heading p{margin:0;color:var(--muted);font-size:.92rem}
-.lab-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.lab-photo-tile{position:relative;isolation:isolate;overflow:hidden;min-width:0;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;background:linear-gradient(135deg,#edf2f6,#dce6ef)}
-.lab-photo-tile img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}
-.lab-photo-tile img.visible{opacity:1}
+/* Gallery */
+.gallery-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.gallery-head .section-lead{margin-bottom:28px}
+.lab-photo-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:230px 230px;gap:16px}
+.lab-photo-tile{position:relative;isolation:isolate;overflow:hidden;margin:0;border-radius:var(--radius);background:linear-gradient(135deg,#e8eef4,#d6e2ec)}
+.lab-photo-tile:first-child{grid-row:span 2}
+.lab-photo-tile:last-child{grid-column:span 2}
+.lab-photo-tile img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s ease,transform 6s ease}
+.lab-photo-tile img.visible{opacity:1;transform:scale(1)}
 .lab-photo-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:14px;text-align:center;color:#61778a}
 .lab-photo-placeholder strong{color:var(--navy);font-size:.95rem}
-.lab-photo-placeholder span{font-size:.82rem}
-.lab-photo-caption{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:30px 14px 10px;color:#fff;font-size:.88rem;font-weight:650;background:linear-gradient(transparent,#102b43d9);pointer-events:none}
-.lab-gallery-note{margin:12px 0 0;color:var(--muted);font-size:.78rem}
-@media(max-width:600px){.lab-gallery{padding:21px}.lab-photo-grid{gap:9px}.lab-photo-caption{font-size:.76rem;padding:24px 9px 8px}}
-@media(prefers-reduced-motion:reduce){.lab-photo-tile img{transition:none}}
-.gallery-item {
-    height: 270px;
+.lab-photo-placeholder span{font-size:.8rem;word-break:break-all}
+.lab-photo-caption{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:40px 18px 14px;color:#fff;font-size:.9rem;font-weight:600;background:linear-gradient(transparent,rgba(8,24,42,.85));pointer-events:none}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:22px}
+.c-card{padding:30px}
+.c-card .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;background:#fdf3de;color:var(--gold-deep)}
+.c-card .ico svg{width:22px;height:22px}
+.c-card h3{margin:0 0 10px;font-size:1.2rem;color:var(--navy)}
+.c-card p{margin:0;color:var(--muted);font-size:.94rem}
+.c-card.feature{background:linear-gradient(160deg,var(--navy),#1b4870);border:none;color:#fff}
+.c-card.feature h3{color:#fff}.c-card.feature p{color:rgba(255,255,255,.78)}
+.c-card.feature .ico{background:rgba(227,181,90,.18);color:var(--gold)}
+.c-card.feature a{color:var(--gold-soft);font-weight:700}
+.c-card.feature a:hover{color:#fff}
+
+/* Footer */
+footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-size:.9rem}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot .brand strong{font-size:1rem}
+.to-top{display:inline-flex;align-items:center;gap:8px;color:#fff;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.to-top:hover{color:var(--night);background:var(--gold)}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1100px){
+  .nav-links a{padding:8px 9px;font-size:.84rem}
+  .dir-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .m-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
-  
-
-/* Google Calendar */
-.calendar-panel{margin-top:38px;padding:28px}
-.calendar-panel h2{margin:0 0 18px;color:var(--navy);font-family:Georgia,"Times New Roman",serif;font-size:1.65rem}
-.calendar-frame{display:block;width:100%;height:650px;border:1px solid var(--line);border-radius:10px;background:#fff}
-@media(max-width:600px){.calendar-panel{padding:18px}.calendar-frame{height:550px}}
-
+@media(max-width:980px){
+  .menu-btn{display:block}
+  .nav-links{position:fixed;top:0;right:0;bottom:0;width:min(300px,82vw);flex-direction:column;align-items:stretch;gap:4px;padding:90px 20px 20px;background:var(--night);box-shadow:-20px 0 40px rgba(0,0,0,.3);transform:translateX(100%);transition:transform .35s ease}
+  .nav-links a{padding:12px 16px;font-size:1rem}
+  .menu-open .nav-links{transform:none}
+  .menu-btn{position:relative;z-index:2}
+  .about-grid{grid-template-columns:1fr}
+  .student-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .alumni-grid{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr 1fr}
+  .contact .c-card:first-child{grid-column:span 2}
+}
+@media(max-width:700px){
+  .container{width:calc(100% - 32px)}
+  .hero{padding:120px 0 90px}
+  .scroll-cue{display:none}
+  .news-card{flex-wrap:wrap;gap:12px}
+  .news-window{flex-basis:100%;order:3;min-height:96px}
+  .news-ctrl{margin-left:auto}
+  .dir-grid,.student-grid,.contact{grid-template-columns:1fr}
+  .contact .c-card:first-child{grid-column:auto}
+  .m-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .area-list{grid-template-columns:1fr}
+  .alum{grid-template-columns:1fr}
+  .alum .photo-wrap{min-height:220px}
+  .lab-photo-grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}
+  .lab-photo-tile:first-child{grid-column:span 2;grid-row:auto}
+  .lab-photo-tile:last-child{grid-column:auto}
+  .section{margin-top:80px}
+  .about-text,.areas{padding:26px}
+}
+@media(max-width:460px){.m-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
-<header class="site-header" id="top"><div class="container">
-<div class="topbar">
-<a class="brand" href="#top" aria-label="DSS Laboratory home">
-  <svg class="lab-logo" viewBox="0 0 64 64" role="img" aria-labelledby="logoTitle">
-    <title id="logoTitle">DSS Laboratory logo</title>
-    <path d="M32 4 56 18v28L32 60 8 46V18L32 4Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
-    <path d="M18 23h10c7 0 11 4 11 9s-4 9-11 9H18V23Z" fill="none" stroke="#f0ce86" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M43 24c-2-2-5-2-7-1-3 2-2 5 1 6l5 2c4 2 4 6 1 8-3 2-7 1-10-1" fill="none" stroke="#f0ce86" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="49" cy="16" r="3" fill="#f0ce86"/>
-    <circle cx="15" cy="48" r="3" fill="#f0ce86"/>
-  </svg>
-  <span><strong>DSS</strong><small>LABORATORY</small></span>
-</a>
-<nav aria-label="Main navigation">
-    <a href="#about">About</a>
-    <a href="#areas">Research Areas</a>
-    <a href="https://amit-banerjee-webpage.github.io/main/">Publications</a>
-    <a href="#objectives">Research Objectives</a>
-    <a href="#people">Ph.D. Students</a>      
-    <a href="#masters">Masters Students</a>
-    <a href="#lab-gallery">Lab Photos</a>
-    <a href="#contact">Contact</a>
-</nav></div>
-<div class="hero"><div class="eyebrow">South Asian University · New Delhi, India</div><h1>Distributed Systems and Services</h1>
-<p>Research on the theory and implementation of autonomous distributed systems—including IoT, edge and cloud computing, and blockchain—to provide transparent, reliable, and customized services.</p></div>
-</div></header>
+<a class="skip" href="#main">Skip to content</a>
 
+<!-- ============ Navigation ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="DSS Laboratory home">
+      <svg class="lab-logo" viewBox="0 0 64 64" role="img" aria-labelledby="logoTitle">
+        <title id="logoTitle">DSS Laboratory logo</title>
+        <path d="M32 4 56 18v28L32 60 8 46V18L32 4Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M18 23h10c7 0 11 4 11 9s-4 9-11 9H18V23Z" fill="none" stroke="#f0ce86" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M43 24c-2-2-5-2-7-1-3 2-2 5 1 6l5 2c4 2 4 6 1 8-3 2-7 1-10-1" fill="none" stroke="#f0ce86" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="49" cy="16" r="3" fill="#f0ce86"/>
+        <circle cx="15" cy="48" r="3" fill="#f0ce86"/>
+      </svg>
+      <span><strong>DSS</strong><small>LABORATORY</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#objectives">Research</a>
+      <a class="ext" href="https://amit-banerjee-webpage.github.io/main/">Publications</a>
+      <a href="#people">Ph.D. Students</a>
+      <a href="#masters">Master's Students</a>
+      <a href="#lab-gallery">Lab Photos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+  </div>
+</header>
 
-<section class="news-bulletin" aria-label="Laboratory announcements">
-  <div class="container news-bulletin-inner">
-
-    <h3 class="announcement-heading">
-      <span class="news-live-dot"></span>
-      Announcements
-    </h3>
-
-    <div class="announcement-window">
-      <ul class="announcement-list">
-
-        <li>
-          <b>Accepted Conference Papers:</b>
-          Arupriya (ICOIN'27 + ANTS'26),
-          Mahen (ICPADS'26 + ANTS'26),
-          Lalitha (HPCC 2026).
-          <span class="congratulations">
-            Congratulations to all!
-          </span>
-        </li>
-
-        <li>
-          <b>Upcoming Conferences:</b>
-          <i>ICDCS 2027</i> (Australia),
-          <i>ICPP 2027</i> (Sapporo, Japan),
-          <i>IPDPS 2027</i> (Seattle, USA),
-          <i>Globecom 2027</i> (UAE).
-        </li>
-
-      </ul>
+<!-- ============ Hero ============ -->
+<section class="hero" id="top">
+  <canvas id="netCanvas" aria-hidden="true"></canvas>
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">South Asian University · New Delhi, India</div>
+      <h1>Distributed Systems <em>&amp; Services</em> Laboratory</h1>
+      <p class="hero-lead">Research on the theory and implementation of autonomous distributed systems, including IoT, edge and cloud computing, and blockchain, to provide transparent, reliable, and customized services.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="#objectives">Explore our research
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#people">Meet the team</a>
+      </div>
     </div>
+  </div>
+  <a class="scroll-cue" href="#announcements" aria-label="Scroll to announcements"></a>
+</section>
 
+<!-- ============ Announcements ============ -->
+<section class="news" id="announcements" aria-label="Laboratory announcements">
+  <div class="container">
+    <div class="news-card">
+      <div class="news-label"><span class="live-dot"></span>Announcements</div>
+      <div class="news-window" id="newsWindow" aria-live="polite">
+        <p class="news-item show"><span><b>Accepted Conference Papers:</b> Arupriya (ICOIN'27 + ANTS'26), Mahen (ICPADS'26 + ANTS'26), Lalitha (HPCC 2026). <span class="congrats">Congratulations to all!</span></span></p>
+        <p class="news-item"><span><b>Upcoming Conferences:</b> <i>ICDCS 2027</i> (Australia), <i>ICPP 2027</i> (Sapporo, Japan), <i>IPDPS 2027</i> (Seattle, USA), <i>Globecom 2027</i> (UAE).</span></p>
+      </div>
+      <div class="news-ctrl">
+        <div class="news-dots" id="newsDots" aria-hidden="true"></div>
+        <button type="button" id="newsPrev" aria-label="Previous announcement">‹</button>
+        <button type="button" id="newsNext" aria-label="Next announcement">›</button>
+      </div>
+    </div>
   </div>
 </section>
-    
-<main class="container">
-<div class="intro-grid">
-<section class="panel" id="about"><h2>Welcome to DSS</h2>
-<p>The Distributed Systems and Services (DSS) laboratory brings together researchers working on the theoretical and implementational challenges of integrating autonomous distributed systems, such as IoT, edge and cloud computing, and blockchain technology. Through research across these domains, the lab aims to contribute to academia, industry, and society, while addressing practical challenges and creating real-world impact.</p></section>
-<aside class="panel" id="areas"><h2>Major Research Areas</h2><ul class="area-list">
-<li>Distributed Systems</li><li>Blockchain Technology</li><li>Internet of Things (IoT)</li><li>Edge–Cloud Environment</li><li>Software-Defined Networks</li><li>Mobile Ad Hoc and Sensor Networks</li>
-</ul></aside></div>
 
+<main class="container" id="main">
 
+<!-- ============ About ============ -->
+<section class="section" id="about">
+  <span class="kicker">Who we are</span>
+  <h2 class="section-title">Welcome to DSS</h2>
+  <div class="about-grid">
+    <div class="card about-text reveal">
+      <p>The Distributed Systems and Services (DSS) laboratory brings together researchers working on the theoretical and implementational challenges of integrating autonomous distributed systems, such as IoT, edge and cloud computing, and blockchain technology. Through research across these domains, the lab aims to contribute to academia, industry, and society, while addressing practical challenges and creating real-world impact.</p>
+      <div class="about-sig"><span class="badge">CSE</span><span>Department of Computer Science and Engineering<br>South Asian University, New Delhi</span></div>
+    </div>
+    <aside class="card areas reveal" id="areas">
+      <h3>Major Research Areas</h3>
+      <ul class="area-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.3 11 16.7 6M7.3 13l9.4 5"/></svg>Distributed Systems</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14M14 17.5h-4a3 3 0 0 1-3-3V10"/></svg>Blockchain Technology</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a6 6 0 0 1 8 0"/><circle cx="12" cy="19" r="1.5" fill="currentColor"/></svg>Internet of Things (IoT)</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7Z"/></svg>Edge–Cloud Environment</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg>Software-Defined Networks</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>Mobile Ad Hoc &amp; Sensor Networks</li>
+      </ul>
+    </aside>
+  </div>
+</section>
 
-<section class="section panel research-objectives-panel" id="objectives">
-<h2 class="section-heading">Research Objectives</h2>
-<p class="section-intro">The DSS Laboratory focuses on four connected research directions in distributed systems and services: data-efficient sensing, computation offloading across edge–cloud environments, blockchain architecture, and programmable network management. The lab investigates non-uniform sampling methods that reduce the volume of time-varying sensor data while preserving reconstruction accuracy; offloading strategies that use edge and cloud resources to improve latency and energy efficiency; blockchain architectures that address decentralization, scalability, security, smart-contract-based data access, and Layer-2 solutions; and software-defined networking techniques that balance controller workloads through switch migration and fractional switch migration. Together, these directions aim to make distributed services more efficient, scalable, reliable, and responsive to changing application and network requirements.</p>
+<!-- ============ Research objectives ============ -->
+<section class="section" id="objectives">
+  <span class="kicker">What we work on</span>
+  <h2 class="section-title">Research Objectives</h2>
+  <p class="section-lead">The DSS Laboratory focuses on four connected research directions in distributed systems and services. Together, these directions aim to make distributed services more efficient, scalable, reliable, and responsive to changing application and network requirements.</p>
 
-<figure class="research-figure" aria-labelledby="research-figure-caption">
+  <div class="dir-grid">
+    <article class="card dir reveal" style="--c:#3f84b3">
+      <span class="num">01</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12h3l2-6 3 12 3-9 2 5 2-2h5"/></svg></div>
+      <h3>Data-Efficient Sensing</h3>
+      <ul><li>Non-uniform sampling of time-varying sensor data</li><li>Preserving signal reconstruction accuracy</li><li>Reduced data volume and bandwidth</li></ul>
+    </article>
+    <article class="card dir reveal" style="--c:#c4922f">
+      <span class="num">02</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 15a4 4 0 0 1-.6-8A6 6 0 0 1 18 6a4.5 4.5 0 0 1-.5 9"/><path d="M12 11v10M9 18l3 3 3-3"/></svg></div>
+      <h3>Edge–Cloud Offloading</h3>
+      <ul><li>Task placement and execution across edge and cloud</li><li>Latency and energy efficiency</li><li>Adaptive offloading decisions</li></ul>
+    </article>
+    <article class="card dir reveal" style="--c:#3f8f78">
+      <span class="num">03</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 20 6.5v9L12 20l-8-4.5v-9L12 2Z"/><path d="M12 11 20 6.5M12 11 4 6.5M12 11v9"/></svg></div>
+      <h3>Blockchain Architecture</h3>
+      <ul><li>Decentralization, scalability and security</li><li>Smart-contract-based data access</li><li>Layer-2 scalability solutions</li></ul>
+    </article>
+    <article class="card dir reveal" style="--c:#7f6aa6">
+      <span class="num">04</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 17M12 11.5l5.5 5.5"/></svg></div>
+      <h3>Software-Defined Networks</h3>
+      <ul><li>Controller load balancing</li><li>Switch migration</li><li>Fractional switch migration</li></ul>
+    </article>
+  </div>
+
+  <div class="outcome reveal">
+    <strong>Toward distributed services that are</strong>
+    <span>Efficient</span><span>Scalable</span><span>Reliable</span><span>Responsive</span>
+  </div>
+
+  <details class="framework">
+    <summary>View the full research framework diagram</summary>
+    <figure class="card research-figure">
 <svg viewBox="0 0 1000 590" role="img" aria-labelledby="research-diagram-title research-diagram-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="research-diagram-title">DSS Laboratory research framework</title>
-<desc id="research-diagram-desc">Four research directions—data-efficient sensing, edge-cloud computation offloading, blockchain architecture, and software-defined network management—contribute to efficient, scalable, reliable, and responsive distributed services.</desc>
+<desc id="research-diagram-desc">Four research directions (data-efficient sensing, edge-cloud computation offloading, blockchain architecture, and software-defined network management) contribute to efficient, scalable, reliable, and responsive distributed services.</desc>
 <defs>
   <linearGradient id="dssCore" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#153451"/><stop offset="1" stop-color="#28658d"/></linearGradient>
   <marker id="dssArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#9aafbf"/></marker>
@@ -315,14 +413,10 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
 </defs>
 <rect x="1" y="1" width="998" height="588" rx="18" fill="#f7f9fb" stroke="#e1e8ee"/>
 <text x="500" y="43" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#627487">RESEARCH FRAMEWORK</text>
-
-<!-- connecting arrows -->
 <path d="M270 190 C330 210 360 230 410 258" fill="none" stroke="#9aafbf" stroke-width="3" marker-end="url(#dssArrow)"/>
 <path d="M730 190 C670 210 640 230 590 258" fill="none" stroke="#9aafbf" stroke-width="3" marker-end="url(#dssArrow)"/>
 <path d="M270 390 C330 370 360 350 410 326" fill="none" stroke="#9aafbf" stroke-width="3" marker-end="url(#dssArrow)"/>
 <path d="M730 390 C670 370 640 350 590 326" fill="none" stroke="#9aafbf" stroke-width="3" marker-end="url(#dssArrow)"/>
-
-<!-- four research areas -->
 <g filter="url(#dssShadow)" font-family="system-ui,sans-serif">
   <rect x="55" y="85" width="310" height="135" rx="13" fill="#fff" stroke="#d7e2eb"/>
   <rect x="55" y="85" width="8" height="135" rx="4" fill="#4d86a8"/>
@@ -330,21 +424,18 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
   <text x="82" y="151" font-size="14" fill="#526779">Non-uniform sampling</text>
   <text x="82" y="174" font-size="14" fill="#526779">Signal reconstruction accuracy</text>
   <text x="82" y="197" font-size="14" fill="#526779">Reduced data and bandwidth</text>
-
   <rect x="635" y="85" width="310" height="135" rx="13" fill="#fff" stroke="#d7e2eb"/>
   <rect x="937" y="85" width="8" height="135" rx="4" fill="#c59b4b"/>
   <text x="662" y="119" font-size="18" font-weight="700" fill="#153451">Edge–Cloud Offloading</text>
   <text x="662" y="151" font-size="14" fill="#526779">Task placement and execution</text>
   <text x="662" y="174" font-size="14" fill="#526779">Latency and energy efficiency</text>
   <text x="662" y="197" font-size="14" fill="#526779">Adaptive offloading decisions</text>
-
   <rect x="55" y="340" width="310" height="135" rx="13" fill="#fff" stroke="#d7e2eb"/>
   <rect x="55" y="340" width="8" height="135" rx="4" fill="#4f927f"/>
   <text x="82" y="374" font-size="18" font-weight="700" fill="#153451">Blockchain Architecture</text>
   <text x="82" y="406" font-size="14" fill="#526779">Decentralization, scalability, security</text>
   <text x="82" y="429" font-size="14" fill="#526779">Smart-contract data access</text>
   <text x="82" y="452" font-size="14" fill="#526779">Layer-2 scalability solutions</text>
-
   <rect x="635" y="340" width="310" height="135" rx="13" fill="#fff" stroke="#d7e2eb"/>
   <rect x="937" y="340" width="8" height="135" rx="4" fill="#8b78a9"/>
   <text x="662" y="374" font-size="18" font-weight="700" fill="#153451">Software-Defined Networks</text>
@@ -352,215 +443,125 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
   <text x="662" y="429" font-size="14" fill="#526779">Switch migration</text>
   <text x="662" y="452" font-size="14" fill="#526779">Fractional switch migration</text>
 </g>
-
-<!-- central research focus -->
 <g filter="url(#dssShadow)">
   <rect x="365" y="235" width="270" height="115" rx="18" fill="url(#dssCore)"/>
   <text x="500" y="278" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#fff">DISTRIBUTED SYSTEMS</text>
   <text x="500" y="304" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#fff">&amp; SERVICES</text>
   <text x="500" y="329" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#e3edf4">Integration · Optimization · Adaptation</text>
 </g>
-
 <path d="M500 350 V510" fill="none" stroke="#9aafbf" stroke-width="3" marker-end="url(#dssArrow)"/>
 <rect x="150" y="515" width="700" height="48" rx="12" fill="#e9f0f5" stroke="#d3e0e9"/>
 <text x="500" y="545" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#153451">Efficient · Scalable · Reliable · Responsive Distributed Services</text>
 </svg>
-</figure>
+      <figcaption>The four research directions converge on efficient, scalable, reliable and responsive distributed services.</figcaption>
+    </figure>
+  </details>
 </section>
 
-  <section class="section panel people-panel" id="people" aria-labelledby="people-heading">
-    <div class="page-heading">
-      <p class="eyebrow" style="color:#9a742b">Our research community</p>
-      <h2 class="section-heading" id="people-heading">Ph.D. Students and Alumni</h2>
-    </div>
+<!-- ============ Ph.D. students ============ -->
+<section class="section" id="people" aria-labelledby="people-heading">
+  <span class="kicker">Our research community</span>
+  <h2 class="section-title" id="people-heading">Ph.D. Students and Alumni</h2>
 
-    <div class="section-head">
-      <span class="section-mark"></span>
-      <h3 id="current-students">Current Ph.D. Students</h3>
-    </div>
-    <div class="student-grid">
-      <article class="student-card">
-        <img class="student-photo" src="images/Shital_1.png" alt="Shital Shukla" loading="lazy">
-        <div class="student-info">
-          <h4>Shital Shukla</h4>
-          <p><strong>Research area:</strong>Software Defined Networks, Quantum Communication</p>
-        </div>
-      </article>
-      <article class="student-card">
-        <img class="student-photo" src="images/arupriya_1.png" alt="Arupriya" loading="lazy">
-        <div class="student-info">
-          <h4>Arupriya</h4>
-          <p><strong>Research area:</strong>Software Defined Networks</p>
-        </div>
-      </article>
-      <article class="student-card">
-        <img class="student-photo" src="images/Anand_1.png" alt="Anand Bharti" loading="lazy">
-        <div class="student-info">
-          <h4>Anand Bharti</h4>
-          <p><strong>Research area:</strong>Cloud and Edge Computing, Resource Schduling</p>
-        </div>
-      </article>
-      <article class="student-card">
-        <img class="student-photo" src="images/Lalitha_1.png" alt="Vaddadi Hari Priya Subramanya Lalitha" loading="lazy">
-        <div class="student-info">
-          <h4>Vaddadi Hari Priya Subramanya Lalitha</h4>
-          <p><strong>Research area:</strong>Distributed Systems, Blockchain</p>
-        </div>
-      </article>
-      <article class="student-card">
-        <img class="student-photo" src="images/Mohen.png" alt="Mahen Mondal" loading="lazy">
-        <div class="student-info">
-          <h4>Mahen Mondal</h4>
-          <p><strong>Research area:</strong> Blockchain, Distributed Systems</p>
-        </div>
-      </article>
-      <article class="student-card">
-        <img class="student-photo" src="images/Him.png" alt="Him Kalfe" loading="lazy">
-        <div class="student-info">
-          <h4>Him Kalfe</h4>
-          <p><strong>Research area:</strong> Image Processing, Computer Vision, Algorithm</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="section-head" style="margin-top:30px">
-      <span class="section-mark"></span>
-      <h3 id="phd-alumni">Ph.D. Alumni</h3>
-    </div>
-    <div class="student-grid">
-      <article class="student-card">
-        <img class="student-photo" src="images/Upen.png" alt="Upendra Prajapati" loading="lazy">
-        <div class="student-info">
-          <h4>Upendra Prajapati</h4>
-          <p><strong>Thesis title:</strong> Greedy-Based Load Balancing using Switch Migration in Multi-Controller Software-Defined Networks</p>
-          <p><strong>Degree awarded:</strong> 2024</p>
-          <p><strong>Current affiliation:</strong> Postdoctoral Fellow at <a href="https://www.researchgate.net/institution/Tokyo-City-University?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InByb2ZpbGUiLCJwYWdlIjoicHJvZmlsZSJ9fQ" target="_blank" rel="noopener noreferrer">Tokyo City University</a></p>
-        </div>
-      </article>
-      <article class="student-card">
-        <img class="student-photo" src="images/sakshi_pandey_1.png" alt="Sakshi Pandey" loading="lazy">
-        <div class="student-info">
-          <h4>Sakshi Pandey</h4>
-          <p><strong>Thesis title:</strong> Balancing Reconstruction Accuracy and Redundancies in Time-Varying Signals using Statistical Sampling Approaches</p>
-          <p><strong>Degree awarded:</strong> 2024</p>
-          <p><strong>Current affiliation:</strong> Assistant Professor at <em>Bennett University</em>, Noida, India</p>
-        </div>
-      </article>
-      <article class="student-card">
-        <img class="student-photo" src="images/mohdsameen_1.png" alt="Mohd Sameen Chisti" loading="lazy">
-        <div class="student-info">
-          <h4>Mohd Sameen Chisti</h4>
-          <p><strong>Thesis title:</strong> On-chain Search Mechanisms for State-Based Blockchains with Parallel Mining</p>
-          <p><strong>Degree awarded:</strong> 2022</p>
-          <p><strong>Current affiliation:</strong> Postdoctoral Fellow at Faculty of Information Technology and Electrical Engineering, NTNU, Norway</p>
-        </div>
-      </article>
-      <article class="student-card">
-        <img class="student-photo" src="images/farhan_1.png" alt="Farhan Sufyan" loading="lazy">
-        <div class="student-info">
-          <h4>Farhan Sufyan</h4>
-          <p><strong>Thesis title:</strong> Queuing-based Computation Offloading Models in IoT, Edge, and Cloud Computing Environment</p>
-          <p><strong>Degree awarded:</strong> 2021</p>
-          <p><strong>Current affiliation:</strong>Assistant Professor at Galgotias University, Noida, India</p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-<section class="section panel masters-panel" id="masters" aria-labelledby="masters-heading">
-  <div class="page-heading">
-    <p class="eyebrow" style="color:#9a742b">Our research community</p>
-    <h2 class="section-heading" id="masters-heading">Master's Students</h2>
+  <div class="sub-head"><h3 id="current-students">Current Ph.D. Students</h3><span class="count">6</span></div>
+  <div class="student-grid">
+    <article class="card student reveal">
+      <div class="photo-wrap"><img src="images/Shital_1.png" alt="Shital Shukla" loading="lazy"><span class="initials">SS</span></div>
+      <div class="student-info"><h4>Shital Shukla</h4><div class="tags"><span>Software-Defined Networks</span><span>Quantum Communication</span></div></div>
+    </article>
+    <article class="card student reveal">
+      <div class="photo-wrap"><img src="images/arupriya_1.png" alt="Arupriya" loading="lazy"><span class="initials">A</span></div>
+      <div class="student-info"><h4>Arupriya</h4><div class="tags"><span>Software-Defined Networks</span></div></div>
+    </article>
+    <article class="card student reveal">
+      <div class="photo-wrap"><img src="images/Anand_1.png" alt="Anand Bharti" loading="lazy"><span class="initials">AB</span></div>
+      <div class="student-info"><h4>Anand Bharti</h4><div class="tags"><span>Cloud &amp; Edge Computing</span><span>Resource Scheduling</span></div></div>
+    </article>
+    <article class="card student reveal">
+      <div class="photo-wrap"><img src="images/Lalitha_1.png" alt="Vaddadi Hari Priya Subramanya Lalitha" loading="lazy"><span class="initials">VL</span></div>
+      <div class="student-info"><h4>Vaddadi Hari Priya Subramanya Lalitha</h4><div class="tags"><span>Distributed Systems</span><span>Blockchain</span></div></div>
+    </article>
+    <article class="card student reveal">
+      <div class="photo-wrap"><img src="images/Mohen.png" alt="Mahen Mondal" loading="lazy"><span class="initials">MM</span></div>
+      <div class="student-info"><h4>Mahen Mondal</h4><div class="tags"><span>Blockchain</span><span>Distributed Systems</span></div></div>
+    </article>
+    <article class="card student reveal">
+      <div class="photo-wrap"><img src="images/Him.png" alt="Him Kalfe" loading="lazy"><span class="initials">HK</span></div>
+      <div class="student-info"><h4>Him Kalfe</h4><div class="tags"><span>Image Processing</span><span>Computer Vision</span><span>Algorithms</span></div></div>
+    </article>
   </div>
 
-<div class="section-head" style="margin-top:30px">
-  <span class="section-mark"></span>
-  <h3>Current Master Students</h3>
-</div>
-
-<div class="masters-grid selected-alumni-grid single-column">
-
-  <article class="masters-card">
-    <h4>Rasesh Chandrayan (MSc+M.Tech)</h4>
-    <p class="period">2024–</p>
-    <p>India</p>
-  </article>
-
-  <article class="masters-card">
-    <h4>Suthesan Kulasingam (MSc+M.Tech)</h4>
-    <p class="period">2024–</p>
-    <p>India</p>
-  </article>
-
-  <article class="masters-card">
-    <h4>Nabil</h4>
-    <p class="period">2024–</p>
-    <p>India</p>
-  </article>
-
-  <article class="masters-card">
-    <h4>Ashutosh Diwan (MSc+M.Tech)</h4>
-    <p class="period">2024–</p>
-    <p>India</p>
-  </article>
-
-
-
-</div>
-<div class="section-head" style="margin-top:30px">
-    <span class="section-mark"></span>
-    <h3>Master's Graduates (Last 5 Years)</h3>
-  </div>
-  <div class="masters-grid selected-alumni-grid">
-  <article class="masters-card">
-    <h4>Anmol Narayan (M.Tech)</h4>
-    <p class="period">2024–2026</p>
-    <p>India</p>
-  </article>
-
-  <article class="masters-card">
-    <h4>Piyush Badlia</h4>
-    <p class="period">2024–2026</p>
-    <p>India</p>
-  </article>
-
-  <article class="masters-card">
-    <h4>Abhinav SG</h4>
-    <p class="period">2024–2026</p>
-    <p>India</p>
-  </article>
-    
-<article class="masters-card">
-      <h4>Prateek Thakur</h4>
-      <p class="period">2022–2024</p>
-      <p>India</p>
+  <div class="sub-head" style="margin-top:56px"><h3 id="phd-alumni">Ph.D. Alumni</h3><span class="count">4</span></div>
+  <div class="alumni-grid">
+    <article class="card alum reveal">
+      <div class="photo-wrap"><img src="images/Upen.png" alt="Upendra Prajapati" loading="lazy"><span class="initials">UP</span></div>
+      <div class="alum-body">
+        <div class="alum-top"><h4>Upendra Prajapati</h4><span class="year">Ph.D. 2024</span></div>
+        <p class="thesis">“Greedy-Based Load Balancing using Switch Migration in Multi-Controller Software-Defined Networks”</p>
+        <p class="affil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span>Postdoctoral Fellow at <a href="https://www.researchgate.net/institution/Tokyo-City-University" target="_blank" rel="noopener noreferrer">Tokyo City University</a>, Japan</span></p>
+      </div>
     </article>
-<article class="masters-card">
-      <h4>Arupriya</h4>
-      <p class="period">2022–2024</p>
-      <p>India</p>
+    <article class="card alum reveal">
+      <div class="photo-wrap"><img src="images/sakshi_pandey_1.png" alt="Sakshi Pandey" loading="lazy"><span class="initials">SP</span></div>
+      <div class="alum-body">
+        <div class="alum-top"><h4>Sakshi Pandey</h4><span class="year">Ph.D. 2024</span></div>
+        <p class="thesis">“Balancing Reconstruction Accuracy and Redundancies in Time-Varying Signals using Statistical Sampling Approaches”</p>
+        <p class="affil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span>Assistant Professor at Bennett University, Noida, India</span></p>
+      </div>
     </article>
-<article class="masters-card">
-      <h4>Yasin Zahin</h4>
-      <p class="period">2022–2024</p>
-      <p>Afghanistan</p>
+    <article class="card alum reveal">
+      <div class="photo-wrap"><img src="images/mohdsameen_1.png" alt="Mohd Sameen Chisti" loading="lazy"><span class="initials">MS</span></div>
+      <div class="alum-body">
+        <div class="alum-top"><h4>Mohd Sameen Chisti</h4><span class="year">Ph.D. 2022</span></div>
+        <p class="thesis">“On-chain Search Mechanisms for State-Based Blockchains with Parallel Mining”</p>
+        <p class="affil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span>Postdoctoral Fellow, Faculty of Information Technology and Electrical Engineering, NTNU, Norway</span></p>
+      </div>
     </article>
-<article class="masters-card">
-      <h4>Irfanullah</h4>
-      <p class="period">2022–2024</p>
-      <p>Afghanistan</p>
-    </article>
-    <article class="masters-card">
-      <h4>Phuntsho Wangdi</h4>
-      <p class="period">2021–2023</p>
-      <p>Bhatun</p>
+    <article class="card alum reveal">
+      <div class="photo-wrap"><img src="images/farhan_1.png" alt="Farhan Sufyan" loading="lazy"><span class="initials">FS</span></div>
+      <div class="alum-body">
+        <div class="alum-top"><h4>Farhan Sufyan</h4><span class="year">Ph.D. 2021</span></div>
+        <p class="thesis">“Queuing-based Computation Offloading Models in IoT, Edge, and Cloud Computing Environment”</p>
+        <p class="affil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span>Assistant Professor at Galgotias University, Noida, India</span></p>
+      </div>
     </article>
   </div>
 </section>
 
-<section class="section panel lab-gallery" id="lab-gallery" aria-labelledby="lab-gallery-title">
-  <div class="lab-gallery-heading">
-    <h2 id="lab-gallery-title">Special Moments @ DSS</h2>
+<!-- ============ Master's students ============ -->
+<section class="section" id="masters" aria-labelledby="masters-heading">
+  <span class="kicker">Our research community</span>
+  <h2 class="section-title" id="masters-heading">Master's Students</h2>
+
+  <div class="sub-head" style="margin-top:28px"><h3>Current Master's Students</h3><span class="count">4</span></div>
+  <div class="m-grid">
+    <article class="card m-card current reveal"><span class="avatar">RC</span><div><h4>Rasesh Chandrayan<small>M.Sc. + M.Tech</small></h4><div class="m-meta"><span class="period">2024–present</span><span>India</span></div></div></article>
+    <article class="card m-card current reveal"><span class="avatar">SK</span><div><h4>Suthesan Kulasingam<small>M.Sc. + M.Tech</small></h4><div class="m-meta"><span class="period">2024–present</span><span>India</span></div></div></article>
+    <article class="card m-card current reveal"><span class="avatar">N</span><div><h4>Nabil</h4><div class="m-meta"><span class="period">2024–present</span><span>India</span></div></div></article>
+    <article class="card m-card current reveal"><span class="avatar">AD</span><div><h4>Ashutosh Diwan<small>M.Sc. + M.Tech</small></h4><div class="m-meta"><span class="period">2024–present</span><span>India</span></div></div></article>
+  </div>
+
+  <div class="sub-head" style="margin-top:48px"><h3>Master's Graduates (Last 5 Years)</h3><span class="count">8</span></div>
+  <div class="m-grid">
+    <article class="card m-card reveal"><span class="avatar">AN</span><div><h4>Anmol Narayan<small>M.Tech</small></h4><div class="m-meta"><span class="period">2024–2026</span><span>India</span></div></div></article>
+    <article class="card m-card reveal"><span class="avatar">PB</span><div><h4>Piyush Badlia</h4><div class="m-meta"><span class="period">2024–2026</span><span>India</span></div></div></article>
+    <article class="card m-card reveal"><span class="avatar">AS</span><div><h4>Abhinav SG</h4><div class="m-meta"><span class="period">2024–2026</span><span>India</span></div></div></article>
+    <article class="card m-card reveal"><span class="avatar">PT</span><div><h4>Prateek Thakur</h4><div class="m-meta"><span class="period">2022–2024</span><span>India</span></div></div></article>
+    <article class="card m-card reveal"><span class="avatar">A</span><div><h4>Arupriya</h4><div class="m-meta"><span class="period">2022–2024</span><span>India</span></div></div></article>
+    <article class="card m-card reveal"><span class="avatar">YZ</span><div><h4>Yasin Zahin</h4><div class="m-meta"><span class="period">2022–2024</span><span>Afghanistan</span></div></div></article>
+    <article class="card m-card reveal"><span class="avatar">I</span><div><h4>Irfanullah</h4><div class="m-meta"><span class="period">2022–2024</span><span>Afghanistan</span></div></div></article>
+    <article class="card m-card reveal"><span class="avatar">PW</span><div><h4>Phuntsho Wangdi</h4><div class="m-meta"><span class="period">2021–2023</span><span>Bhutan</span></div></div></article>
+  </div>
+</section>
+
+<!-- ============ Gallery ============ -->
+<section class="section" id="lab-gallery" aria-labelledby="lab-gallery-title">
+  <div class="gallery-head">
+    <div>
+      <span class="kicker">Life at the lab</span>
+      <h2 class="section-title" id="lab-gallery-title">Special Moments @ DSS</h2>
+      <p class="section-lead">Conferences, seminars and everyday moments from our lab community. Photos rotate every few seconds.</p>
+    </div>
   </div>
   <div class="lab-photo-grid" id="labPhotoGrid">
     <figure class="lab-photo-tile">
@@ -586,108 +587,216 @@ footer{padding:24px 0;color:#dce7ef;background:#102b43;font-size:.9rem}footer .c
   </div>
 </section>
 
-  
-<section class="section" id="contact"><h2 class="section-heading">Contact</h2><div class="contact">
-<div class="panel"><p><strong>Distributed Systems and Services Laboratory</strong><br>Department of Computer Science and Engineering<br>South Asian University</p>
-<p><strong>Office Address</strong><br>South Asian University, Rajpur Road, Maidan Garhi, New Delhi, Delhi 110068, India.</p></div>
-<div class="panel"><p><strong>Faculty</strong></p><p><a href="https://amit-banerjee-webpage.github.io/main/">Amit Banerjee</a><br>Associate Professor<br>Department of Computer Science and Engineering<br>South Asian University</p></div>
-</div></section></main>
-<footer><div class="container"><span>Distributed Systems and Services Laboratory · South Asian University</span><a href="#top" style="color:#fff">Back to top ↑</a></div></footer>
+<!-- ============ Contact ============ -->
+<section class="section" id="contact">
+  <span class="kicker">Get in touch</span>
+  <h2 class="section-title">Contact</h2>
+  <div class="contact">
+    <div class="card c-card feature reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+      <h3>Faculty</h3>
+      <p><a href="https://amit-banerjee-webpage.github.io/main/">Amit Banerjee</a><br>Associate Professor<br>Department of Computer Science and Engineering<br>South Asian University</p>
+    </div>
+    <div class="card c-card reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+      <h3>Laboratory</h3>
+      <p>Distributed Systems and Services Laboratory<br>Department of Computer Science and Engineering<br>South Asian University</p>
+    </div>
+    <div class="card c-card reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+      <h3>Office Address</h3>
+      <p>South Asian University, Rajpur Road, Maidan Garhi, New Delhi, Delhi 110068, India</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <a class="brand" href="#top" aria-label="DSS Laboratory home">
+      <span><strong>DSS</strong><small>LABORATORY</small></span>
+    </a>
+    <span>Distributed Systems and Services Laboratory · South Asian University</span>
+    <a class="to-top" href="#top">Back to top ↑</a>
+  </div>
+</footer>
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
-  // News ticker pause/play.
-  const bulletin = document.querySelector('.news-bulletin');
-  const newsToggle = document.getElementById('newsToggle');
-  if (bulletin && newsToggle) {
-    newsToggle.addEventListener('click', () => {
-      const paused = bulletin.classList.toggle('is-paused');
-      newsToggle.textContent = paused ? 'Play' : 'Pause';
-      newsToggle.setAttribute('aria-pressed', String(paused));
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Sticky nav + mobile menu ---- */
+  const nav = document.getElementById('siteNav');
+  const menuBtn = document.getElementById('menuBtn');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive: true});
+  menuBtn.addEventListener('click', () => {
+    const open = document.body.classList.toggle('menu-open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => {
+    document.body.classList.remove('menu-open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+
+  /* ---- Highlight the nav link of the section in view ---- */
+  const links = Array.from(document.querySelectorAll('#navLinks a[href^="#"]'));
+  const sections = links.map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+      }
     });
+  }, {rootMargin: '-45% 0px -50% 0px'});
+  sections.forEach(s => spy.observe(s));
+
+  /* ---- Reveal on scroll ---- */
+  const revealEls = document.querySelectorAll('.reveal');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealEls.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold: .12});
+    revealEls.forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
   }
 
-// Add your real photo filenames to this list. The paths are relative to this HTML file.
-const labPhotos = [
-  {src: 'lab-photos/lab-01.jpg'},
-  {src: 'lab-photos/lab-02.jpg'},
-  {src: 'lab-photos/lab-03.jpg'},
-  {src: 'lab-photos/lab-04.jpg'},
-  {src: 'lab-photos/lab-05.jpg'},
-  {src: 'lab-photos/ICPADS-2025.png'},
-  {src: 'lab-photos/Lalitha_HPCC_2026_1.jpeg'},
-  {src: 'lab-photos/Lalitha_HPCC_2026_2.jpeg'},
-  {src: 'lab-photos/ICTON-2026-Prague-2.jpg'},
-  {src: 'lab-photos/Mahen_ICPADS_2026_1.jpeg'},
-  {src: 'lab-photos/Mahen_ICPADS_2026_2.jpeg'},
-  {src: 'lab-photos/Mahen_ICPADS_2026_3.jpeg'},
-  {src: 'lab-photos/Mahen_ICPADS_2026_4.jpeg'},
-];
+
+  /* ---- Photo fallback: show initials if a portrait is missing ---- */
+  document.querySelectorAll('.photo-wrap img').forEach(img => {
+    const fail = () => img.parentElement.classList.add('noimg');
+    if (img.complete && img.naturalWidth === 0) fail();
+    img.addEventListener('error', fail);
+  });
+
+  /* ---- Announcements rotator ---- */
+  const items = Array.from(document.querySelectorAll('.news-item'));
+  const dotsBox = document.getElementById('newsDots');
+  const newsWindow = document.getElementById('newsWindow');
+  let newsIdx = 0, newsTimer = null;
+  items.forEach(() => dotsBox.appendChild(document.createElement('i')));
+  const dots = Array.from(dotsBox.children);
+  const showNews = i => {
+    newsIdx = (i + items.length) % items.length;
+    items.forEach((it, k) => it.classList.toggle('show', k === newsIdx));
+    dots.forEach((d, k) => d.classList.toggle('on', k === newsIdx));
+  };
+  const startNews = () => { if (!reduceMotion && items.length > 1) newsTimer = setInterval(() => showNews(newsIdx + 1), 6000); };
+  const stopNews = () => clearInterval(newsTimer);
+  document.getElementById('newsPrev').addEventListener('click', () => { stopNews(); showNews(newsIdx - 1); startNews(); });
+  document.getElementById('newsNext').addEventListener('click', () => { stopNews(); showNews(newsIdx + 1); startNews(); });
+  newsWindow.addEventListener('mouseenter', stopNews);
+  newsWindow.addEventListener('mouseleave', startNews);
+  showNews(0); startNews();
+
+  /* ---- Hero network animation ---- */
+  const canvas = document.getElementById('netCanvas');
+  const ctx = canvas.getContext('2d');
+  let W, H, nodes = [], rafId = null;
+  const resize = () => {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = canvas.offsetWidth; H = canvas.offsetHeight;
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const count = Math.round(Math.min(70, W * H / 16000));
+    nodes = Array.from({length: count}, () => ({
+      x: Math.random() * W, y: Math.random() * H,
+      vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35,
+      r: Math.random() * 1.8 + 1, gold: Math.random() < .18
+    }));
+  };
+  const draw = () => {
+    ctx.clearRect(0, 0, W, H);
+    const max = 140;
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      for (let j = i + 1; j < nodes.length; j++) {
+        const b = nodes[j], dx = a.x - b.x, dy = a.y - b.y, d = Math.hypot(dx, dy);
+        if (d < max) {
+          ctx.strokeStyle = `rgba(150,195,230,${(1 - d / max) * .28})`;
+          ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+      }
+    }
+    nodes.forEach(n => {
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+      ctx.fillStyle = n.gold ? 'rgba(240,206,134,.95)' : 'rgba(190,220,245,.8)'; ctx.fill();
+    });
+  };
+  const tick = () => {
+    nodes.forEach(n => {
+      n.x += n.vx; n.y += n.vy;
+      if (n.x < 0 || n.x > W) n.vx *= -1;
+      if (n.y < 0 || n.y > H) n.vy *= -1;
+    });
+    draw(); rafId = requestAnimationFrame(tick);
+  };
+  resize();
+  if (reduceMotion) draw(); else tick();
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { resize(); if (reduceMotion) draw(); }, 150); });
+  // Pause the animation when the hero is off screen.
+  new IntersectionObserver(([e]) => {
+    if (reduceMotion) return;
+    if (e.isIntersecting && !rafId) tick();
+    else if (!e.isIntersecting && rafId) { cancelAnimationFrame(rafId); rafId = null; }
+  }).observe(canvas);
+
+  /* ---- Lab photo slideshow ---- */
+  // Add your real photo filenames to this list. Paths are relative to this HTML file.
+  // An optional caption can be added, e.g. {src: 'lab-photos/x.jpg', caption: 'ICPADS 2026'}.
+  const labPhotos = [
+    {src: 'lab-photos/lab-01.jpg'},
+    {src: 'lab-photos/lab-02.jpg'},
+    {src: 'lab-photos/lab-03.jpg'},
+    {src: 'lab-photos/lab-04.jpg'},
+    {src: 'lab-photos/lab-05.jpg'},
+    {src: 'lab-photos/ICPADS-2025.png', caption: 'ICPADS 2025'},
+    {src: 'lab-photos/Lalitha_HPCC_2026_1.jpeg', caption: 'Lalitha at HPCC 2026'},
+    {src: 'lab-photos/Lalitha_HPCC_2026_2.jpeg', caption: 'Lalitha at HPCC 2026'},
+    {src: 'lab-photos/ICTON-2026-Prague-2.jpg', caption: 'ICTON 2026, Prague'},
+    {src: 'lab-photos/Mahen_ICPADS_2026_1.jpeg', caption: 'Mahen at ICPADS 2026'},
+    {src: 'lab-photos/Mahen_ICPADS_2026_2.jpeg', caption: 'Mahen at ICPADS 2026'},
+    {src: 'lab-photos/Mahen_ICPADS_2026_3.jpeg', caption: 'Mahen at ICPADS 2026'},
+    {src: 'lab-photos/Mahen_ICPADS_2026_4.jpeg', caption: 'Mahen at ICPADS 2026'},
+  ];
 
   const tiles = Array.from(document.querySelectorAll('.lab-photo-tile'));
-  if (!tiles.length) return;
+  if (!tiles.length || !labPhotos.length) return;
+  const defaultCaptions = tiles.map(t => t.querySelector('.lab-photo-caption').textContent);
+  const shuffle = arr => { const c = arr.slice(); for (let i = c.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [c[i], c[j]] = [c[j], c[i]]; } return c; };
+  let photoOrder = shuffle(labPhotos), currentIndex = 0;
 
-  let photoOrder = [];
-  let currentIndex = 0;
-
-  function shuffle(items) {
-    const copy = items.slice();
-    for (let i = copy.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copy[i], copy[j]] = [copy[j], copy[i]];
-    }
-    return copy;
-  }
-
-  function nextPhotoSet() {
-    // Re-shuffle when the current deck is exhausted; avoid repeating the previous first image.
-    let nextOrder = shuffle(labPhotos);
-    if (photoOrder.length && nextOrder[0].src === photoOrder[photoOrder.length - 1].src && nextOrder.length > 1) {
-      [nextOrder[0], nextOrder[1]] = [nextOrder[1], nextOrder[0]];
-    }
-    photoOrder = nextOrder;
-    currentIndex = 0;
-    showFourPhotos();
-  }
-
-  function showFourPhotos() {
+  function showPhotos() {
     tiles.forEach((tile, index) => {
       const photo = photoOrder[(currentIndex + index) % photoOrder.length];
       const img = tile.querySelector('img');
       const placeholder = tile.querySelector('.lab-photo-placeholder');
       const caption = tile.querySelector('.lab-photo-caption');
+      const label = photo.caption || defaultCaptions[index];
       img.classList.remove('visible');
-      img.onload = () => {
-        placeholder.hidden = true;
-        img.classList.add('visible');
-      };
+      img.onload = () => { placeholder.hidden = true; requestAnimationFrame(() => img.classList.add('visible')); };
       img.onerror = () => {
         img.classList.remove('visible');
         placeholder.hidden = false;
         placeholder.querySelector('strong').textContent = 'Photo not added yet';
         placeholder.querySelector('span').textContent = photo.src;
       };
-      img.src = photo.src;
-      img.alt = photo.caption;
-      caption.textContent = photo.caption;
+      setTimeout(() => { img.src = photo.src; }, reduceMotion ? 0 : 350);
+      img.alt = label;
+      caption.textContent = label;
     });
   }
-
-  function advanceSlideshow() {
-    if (!photoOrder.length) {
-      nextPhotoSet();
-      return;
-    }
-    currentIndex = (currentIndex + tiles.length) % photoOrder.length;
-    if (currentIndex === 0) photoOrder = shuffle(photoOrder);
-    showFourPhotos();
+  function advance() {
+    currentIndex += tiles.length;
+    if (currentIndex >= photoOrder.length) { photoOrder = shuffle(labPhotos); currentIndex = 0; }
+    showPhotos();
   }
-
-  if (labPhotos.length) {
-    nextPhotoSet();
-    window.setInterval(advanceSlideshow, 6000);
-  }
+  showPhotos();
+  if (labPhotos.length > tiles.length) setInterval(advance, 6000);
 });
 </script>
-
-</body></html>
+</body>
+</html>
