@@ -77,6 +77,8 @@ h1,h2,h3,h4{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em}
 .scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:cue 1.8s infinite}
 @keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
 
+
+  
 /* ---------- Announcements ---------- */
 .news-card{display:flex;flex-direction:column;padding:34px}
 .news-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
@@ -167,6 +169,26 @@ details.framework[open] summary::before{transform:rotate(45deg)}
 .sub-head h3{margin:0;color:var(--navy);font-size:1.45rem}
 .sub-head .count{padding:3px 10px;border-radius:999px;background:#fdf3de;color:var(--gold-deep);font-size:.78rem;font-weight:700;font-family:var(--sans)}
 .sub-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  
+.student-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.student-header h4 {
+  margin: 0;
+}
+
+.student-header a {
+  font-size: 13px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+.student-header a:hover {
+  text-decoration: underline;
+}
 .student-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .student .photo-wrap{height:250px}
 .student{overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
@@ -541,18 +563,22 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
     <img src="images/Mohen.png" alt="Mahen Mondal" loading="lazy">
     <span class="initials">MM</span>
   </div>
-<div class="student-info">
-  <h4>Mahen Mondal</h4>
-  <a href="https://mahen11.netlify.app"
-     target="_blank"
-     rel="noopener noreferrer">
-    Personal Webpage
-  </a>
-  <div class="tags">
-    <span>Blockchain</span>
-    <span>Distributed Systems</span>
+
+  <div class="student-info">
+    <div class="student-header">
+      <h4>Mahen Mondal</h4>
+      <a href="https://mahen11.netlify.app"
+         target="_blank"
+         rel="noopener noreferrer">
+        [Webpage]
+      </a>
+    </div>
+
+    <div class="tags">
+      <span>Blockchain</span>
+      <span>Distributed Systems</span>
+    </div>
   </div>
-</div>
 </article>
     <article class="card student reveal">
       <div class="photo-wrap"><img src="images/Him.png" alt="Him Kalfe" loading="lazy"><span class="initials">HK</span></div>
